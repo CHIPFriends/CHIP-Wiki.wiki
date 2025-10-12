@@ -40,8 +40,8 @@ Finding, comparing, installing applications and software for C.H.I.P, C.H.I.P.Pr
 * [[Compatible games and emulators list]] - Everyone love games. This list will help you to know what you can run on your C.H.I.P. or PocketC.H.I.P.
 
 # GET LIVE HELP
-* [[Online Chats]] - Other places you can get help and chat to like minded people
-* [NTC's CHIP Message Board](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/) - VERY valuable resource for asking questions and having discussions. BBS has finally died. Folks have archived the bbs, see the Archive page linked to above..
+* [[Online Chats|Chats]] - Other places you can get help and chat to like minded people
+* [NTC's CHIP Message Board (Archived)](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/) - VERY valuable resource for asking questions and having discussions. BBS has finally died. Folks have archived the bbs, see the Archive page linked to above..
 * [ChipCommunity Sub-Reddit](https://www.reddit.com/r/ChipCommunity) - Dedicated resource for asking questions about C.H.I.P and PocketC.H.I.P.
 * [LinuxQuestions.org](http://www.linuxquestions.org/) - Has a specific subforum for [General Linux Software Questions](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-software-2/) and one for [Hardware related questions for Embedded and Single Board Computers](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-embedded-and-single-board-computer-78/)
 * [Ubuntu Forums](http://www.ubuntuforums.org/) - Get help in the [Ubuntu/Debian BASED subforum](https://ubuntuforums.org/forumdisplay.php?f=452)
@@ -54,55 +54,54 @@ Collective wisdom on how to get things done.
 
 ## Flashing and configuring CHIP & pro
 * [[Flash from command line]] - Flashing CHIP from the command line
-* [Flashing Buildroot Image from Ubuntu](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Flashing_Buildroot_Image_from_Ubuntu) - Flashing CHIP Pro Buildroot Image from Ubuntu
-* [Startup Program with Buildroot](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Startup_Program_with_Buildroot) - Startup Program with Buildroot
-* [U-Boot Environment](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/U-Boot_Environment) - Working with U-Boot environment variables after boot
-* [Automate CHIP configuration](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Automate_CHIP_configuration) - Programmatically set up a CHIP with software and configuration
-* [Minimize power consumption](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Power#Saving_power) - steps to reduce CHIP's power consumption.
-* [Flash#Extend life](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Flash#Extend_life) - flash memory can be written to a finite number of cycles. How to minimize flash writes.
+* [[Flashing Buildroot Image from Ubuntu]] - Flashing CHIP Pro Buildroot Image from Ubuntu
+* [[Startup Program with Buildroot]] - Startup Program with Buildroot
+* [[U-Boot Environment]] - Working with U-Boot environment variables after boot
+* [[Automate CHIP configuration]] - Programmatically set up a CHIP with software and configuration
+* [[Minimize power consumption|Power#saving-power]] - steps to reduce CHIP's power consumption.
+* [[Flash#Extend life]] - flash memory can be written to a finite number of cycles. How to minimize flash writes.
 
 ## Using CHIP
-* [Calibrate Touchscreen](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Calibrate_Touchscreen) - How to calibrate the touchscreen in Xorg
-* [Awesome Projects](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Awesome_Projects) - Tell us what you did and how you did it. Go ahead and brag a little.
-* [Remote Desktop](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Remote_Desktop) - how to log into CHIP over the network.
+* [[Calibrate Touchscreen]] - How to calibrate the touchscreen in Xorg
+* [[Awesome Projects]] - Tell us what you did and how you did it. Go ahead and brag a little.
+* [[Remote Desktop]] - how to log into CHIP over the network.
 * [Chromium on CHIP](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/t/chromium-on-chip-pepper-flash/2364/4?u=fordsfords) - process to get Chromium (the open-source version of the Chrome browser) and Pepper Flash (open-source Flash viewer). These allow viewing YouTube videos.
-* [Software Libraries](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Software_Libraries) - Accessing CHIP's peripherals, the easy way.
-* [Setting up text mode on PocketCHIP 4.3](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Setting_up_text_mode_on_PocketCHIP_4.3) - Complete guide how to set up text mode properly from a clean PocketCHIP 4.3 firmware
+* [[Software Libraries]] - Accessing CHIP's peripherals, the easy way.
+* [[Setting up text mode on PocketCHIP 4.3]] - Complete guide how to set up text mode properly from a clean PocketCHIP 4.3 firmware
 
 ## Attaching peripherals
-* [GPIO Info](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/GPIO_Info) - Half the fun of CHIP is being able to interact with the Real World with its General Purpose Input/Output lines.
-* [OneWire Support](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/OneWire_Support) using reenzo's rd235+ Kernel
-* [PWM support](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/PWM_support) using rd235a+ kernel, and also vanilla kernel
-* [SPI support](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/SPI_support) using rd235a+ kernel
-* [Add a enc28j60 Ethernet interface](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Add_a_enc28j60_Ethernet_interface) using rd235b+ kernel
-* [Create a very basic WiFi access point](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/t/create-a-very-basic-wifi-access-point/1727?u=fordsfords) - make CHIP into a *source* of WIFI, not just a client (convert wlan1 into a wireless AP. Note: Does not include routing).
-* [Bluetooth](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Bluetooth) How to use Bluetooth to connect to other devices
-* [Re-use an old printer](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Re-use_an_old_printer) - Re-use an old parallel printer (or new USB one) with C.H.I.P., CUPS, and a converter cable
+* [[GPIO Info]] - Half the fun of CHIP is being able to interact with the Real World with its General Purpose Input/Output lines.
+* [[OneWire Support]] using reenzo's rd235+ Kernel
+* [[PWM support]] using rd235a+ kernel, and also vanilla kernel
+* [[SPI support]] using rd235a+ kernel
+* [[Add a enc28j60 Ethernet interface]] using rd235b+ kernel
+* [Create a very basic WiFi access point](https://web.archive.org/web/20201112031913/https://bbs.nextthing.co/t/create-a-very-basic-wifi-access-point/1727?u=fordsfords) - make CHIP into a *source* of WIFI, not just a client (convert wlan1 into a wireless AP. Note: Does not include routing).
+* [[Bluetooth]] How to use Bluetooth to connect to other devices
+* [[Re-use an old printer]] - Re-use an old parallel printer (or new USB one) with C.H.I.P., CUPS, and a converter cable
 
 # NTC COMPUTERS
 Facts about and comparisons of NTC computers and their kernels, including lists of what comes pre-installed. Also see the Advanced Hacking sections "Measurements" and "hardware Information"
 
-* [Software Info](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Software_Info) - General info about CHIP OS.
-* [CHIP vs CHIP Pro](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/CHIP_vs_CHIP_Pro) - The all inclusive guide comparing the CHIP and the CHIP Pro.
-
+* [[Software Info]] - General info about CHIP OS.
+* [[CHIP vs CHIP Pro]] - The all inclusive guide comparing the CHIP and the CHIP Pro.
 
 # ACCESSORIES
-* [DIPs](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/DIPs) - Add-on boards that are made to fit on CHIP (a.k.a. "shields", "capes", etc).
-* [PocketCHIP](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/PocketCHIP) - Super Handy Fun Computer.
-* [USB Devices](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php?title=USB_Devices&action=edit&redlink=1) - Interesting USB peripherals for CHIP.
-* [I2C Devices](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/I2C_Devices) - Interesting I2C bus devices for CHIP.
-* [Cases](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Cases) - from custom-made 3D printing, to modifying existing products, to building toys like Lego.
-* [Hummus Ethernet DIP: static IP via DHCP](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Hummus_Ethernet_DIP:_static_IP_via_DHCP) - (post is now Obsolete) How to obtain a static IP via DHCP for the Hummus Ethernet DIP.
+* [[DIPs]] - Add-on boards that are made to fit on CHIP (a.k.a. "shields", "capes", etc).
+* [[PocketCHIP]] - Super Handy Fun Computer.
+* [[USB Devices]] - Interesting USB peripherals for CHIP.
+* [[I2C Devices]] - Interesting I2C bus devices for CHIP.
+* [[Cases]] - from custom-made 3D printing, to modifying existing products, to building toys like Lego.
+* [[Hummus Ethernet DIP: static IP via DHCP]] - (post is now Obsolete) How to obtain a static IP via DHCP for the Hummus Ethernet DIP.
 
 # ADVANCED HACKING
-* [Kernel Hacking](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Kernel_Hacking) - Building and downloading new operating systems.
-* [Hardware Information](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Hardware_Information) - Stuff CHIPsters have learned the hard way.
-* [Measurements](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Measurements) - Measurements of speed, power usage, memory footprint, etc.
-* [How does flashing work](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/How_does_flashing_work) ([original source](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/t/chip-flashing-the-rest-of-the-story/6066/16?u=fordsfords)) - some good information about CHIP flashing.
-* [U-Boot and flashing](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Chip9$_U-Boot:_how_to_test_a_new_kernel_(in_a_safe_way)) - Some tips how to enter boot command prompt, booting single user mode, and more
+* [[Kernel Hacking]] - Building and downloading new operating systems.
+* [[Hardware Information]] - Stuff CHIPsters have learned the hard way.
+* [[Measurements]] - Measurements of speed, power usage, memory footprint, etc.
+* [[How does flashing work]] - some good information about CHIP flashing.
+* [[U-Boot and flashing|Chip9$ U Boot: how to test a new kernel (in a safe way)]] - Some tips how to enter boot command prompt, booting single user mode, and more
 
 # DEVELOPMENT
-* [CMake Cross Compile](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/CMake_Cross_Compile) - Cross compiling with CMake without Vagrant VM.
+* [[CMake Cross Compile]] - Cross compiling with CMake without Vagrant VM.
 
 # SHARING CODE
 Got a git repository with some fun, cool or amazing stuff you wish to share with the community?
