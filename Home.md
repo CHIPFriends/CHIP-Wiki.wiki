@@ -1,4 +1,4 @@
-| :warning: Dead Links Ahead! |
+| :warning: Broken Links Ahead! |
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute, fix broken links, restore images, and help bring this archive back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. | 
 
