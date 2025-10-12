@@ -53,30 +53,33 @@ See [https://github.com/fordsfords/wlan_pwr/tree/gh-pages](https://github.com/fo
 ## Security
 Out of the box, CHIP has two accounts pre-installed: "root" and "chip". Both have the password "chip" and are accessible over WIFI. Even if your WIFI network is password protected, it is a good idea for you to secure your CHIP. Here are some commands you can enter from a terminal window to help. They should be entered exactly as shown (use cut-and-paste).
 
-`
-passwd    # change "chip" account's password
-sudo passwd -l root    # lock the root account from direct login
-sudo sed -i.old /etc/ssh/sshd_config -e'/PermitRootLogin/s/yes/no/'    # configure sshd to not allow root
-sudo service ssh restart
-`
+
+    passwd    # change "chip" account's password
+    sudo passwd -l root    # lock the root account from direct login
+    sudo sed -i.old /etc/ssh/sshd_config -e'/PermitRootLogin/s/yes/no/'    # configure sshd to not allow root
+    sudo service ssh restart
+
 
 This disallows anyone from logging directly into the root account, including using the "su" command. Instead, you must log in as "chip" and use "sudo" to perform privileged operations. If you want a root shell, enter:
 
-`
-sudo -s
-`
+    sudo -s
 
-In addition, there are times that security vulnerabilities are discovered in Linux. So you should periodically [Update CHIP Software](https://github.com/CHIPFriends/CHIP-Wiki/wiki/Care-and-Feeding#Update CHIP Software)
+In addition, there are times that security vulnerabilities are discovered in Linux. So you should periodically [Update CHIP Software](https://github.com/CHIPFriends/CHIP-Wiki/wiki/Care-and-Feeding#update-chip-software)
 
 ## Update CHIP Software
-Note: As of July 2018 the Next Thing Co. update repositories are offline. To use the archived mirrors you must edit the sources list file to point to one of the archives. [related forum post](https://web.archive.org/web/20201111233745/https://bbs.nextthing.co/t/planning-for-the-inevitable/19958) [JF Possibilities' instructions page](https://web.archive.org/web/20201111233745/http://chip.jfpossibilities.com/chip/debian/)
+Note: As of July 2018 the Next Thing Co. update repositories are offline. To use the archived mirrors you must edit the sources list file to point to one of the archives. [related forum post](https://web.archive.org/web/20201111233745/https://bbs.nextthing.co/t/planning-for-the-inevitable/19958) [JF Possibilities' instructions page](http://chip.jfpossibilities.com/chip/debian/)
 
-sudo nano /etc/apt/sources.list
+
+    sudo nano /etc/apt/sources.list
+
+
 Change all the occurrences of "opensource.nextthing.co" to "chip.jfpossibilities.com" or "chip.lotek.fr".
 
 To use Pico-8 you must also edit the apt preferences changing "opensource.nextthing.co" to the same archive you used in your sources.lst file. [from this forum post](https://web.archive.org/web/20201111233745/https://bbs.nextthing.co/t/planning-for-the-inevitable/19958/114)
 
-sudo nano /etc/apt/preferences
+
+    sudo nano /etc/apt/preferences
+
 
 This is different from downloading the operating system from scratch (i.e. "flashing" the chip), which updates the kernel as well as the distro. This is just updating the distro. You should do this periodically! Software vulnerabilities *are* discovered in Linux, so you want to keep your OS patched.
 
@@ -84,8 +87,9 @@ It is assumed that you have set up WIFI so that your CHIP can access the Interne
 
 Open a terminal window and enter:
 
-sudo apt update
-sudo apt upgrade
+    sudo apt update
+    sudo apt upgrade
+
 One or both of these commands can take quite a while to execute.
 
 Set Locales
@@ -93,10 +97,15 @@ Out of the box, CHIP doesn't have locales installed (i.e. where are you geograph
 
 First update apt-get and install locales:
 
-sudo apt update
-sudo apt install locales
+
+    sudo apt update
+    sudo apt install locales
+
+
 Now update your locales and timezone:
 
-sudo locale-gen en_US en_US.UTF-8  # only use "en_US" if you are in the USA.
-sudo dpkg-reconfigure locales           # if in the USA, select "en_US" locales.
-sudo dpkg-reconfigure tzdata            # select your timezone
+
+    sudo locale-gen en_US en_US.UTF-8  # only use "en_US" if you are in the USA.
+    sudo dpkg-reconfigure locales           # if in the USA, select "en_US" locales.
+    sudo dpkg-reconfigure tzdata            # select your timezone
+
