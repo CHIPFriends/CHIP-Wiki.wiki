@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223185024/http://www.chip-community.org:80/index.php/Chip9$\_U-Boot:\_how\_to\_test\_a\_new\_kernel\_(in\_a\_safe\_way))
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Chip9$ U-Boot: how to test a new kernel (in a safe way)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ... without reflashing the entire disk image...
 
@@ -51,35 +12,6 @@ If you want to boot your C.H.I.P. Debian image using another Linux
 kernel (not the one provided with the image) and you want to be able to
 revert to the original kernel if something goes wrong.... this guide is
 for you.
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Set up your
-    backup kernel (a.k.a. plan B or last
-    resort)](#Set_up_your_backup_kernel_.28a.k.a._plan_B_or_last_resort.29)
-  - [2 You need
-    (UART1) console
-    access\!](#You_need_.28UART1.29_console_access.21)
-  - [3 Be Quick\!
-    type space\!](#Be_Quick.21_type_space.21)
-  - [4 A tiny
-    request for people @ Next Thing
-    Co.](#A_tiny_request_for_people_.40_Next_Thing_Co.)
-  - [5 update
-    (2016Feb)](#update_.282016Feb.29)
-  - [6 boot in
-    single user mode](#boot_in_single_user_mode)
-  - [7 boot in
-    single user mode with the root filesystem read only
-    mode](#boot_in_single_user_mode_with_the_root_filesystem_read_only_mode)
-
-
 
 ## Set up your backup kernel (a.k.a. plan B or last resort)
 
