@@ -1,9 +1,11 @@
-| :warning: Dead Links Ahead! This Wiki page is under construction. Feel free to contribute, fix broken links, restore images, and help bring this archive back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again | 
-|----------------------------------------------|
+| :warning: Dead Links Ahead! |
+|:----------------------------------------------|
+|This Wiki page is under construction. Feel free to contribute, fix broken links, restore images, and help bring this archive back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. | 
 
 
-| :exclamation: Next Thing Co. has abruptly ceased operations many years ago. So there is no longer official support but the community, at the time, did all it could to preserve all CHIP related online assets and archived them. See the [[Archives]] page for more information | 
-|----------------------------------------------|
+| :exclamation: Next Thing Co. has abruptly ceased operations many years ago. |
+|:----------------------------------------------|
+| There is no longer official support but the community, at the time, did all it could to preserve all CHIP related online assets and archived them. See the [[Archives]] page for more information | 
 
 
 ![Chipcomlogo.png](https://github.com/CHIPFriends/CHIP-Wiki/blob/main/Chipcomlogo.png)
