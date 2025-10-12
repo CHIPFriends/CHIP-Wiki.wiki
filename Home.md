@@ -25,7 +25,7 @@ The following are good places to start looking for information, or you can look 
 
 # BEGINNERS START HERE
 * [[Care and Feeding]] - NOT JUST FOR BEGINNERS: Dos and don'ts for keeping you and your CHIP healthy and sane.
-* [[Documentation]] - CHIP, DIP, PocketCHIP, CHIP Pro, and Gadget Documentation from NTC (pdfs)
+* [Documentation](https://chipfriends.github.io/docs/) - [CHIP](https://chipfriends.github.io/docs/chip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/chip_docs.pdf)), [DIP](https://chipfriends.github.io/docs/dip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/dip_docs.pdf)), [PocketCHIP](https://chipfriends.github.io/docs/pocketchip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/pocketchip_docs.pdf)), [CHIP Pro](https://chipfriends.github.io/docs/chip_pro.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/chip_pro_docs.pdf)), and [Gadget](https://chipfriends.github.io/docs/gadget.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/gadget_docs.pdf)) from NTC 
 * [[Turn it on]] - How to start it up for the first time!
 * [[Troubleshooting]] - CHIP not boot? Scrambled video? Smoke and flames? Here's how others solved similar problems.
 * [[You don't have a TV?]] - Use a VNC server running on CHIP as a remote display so you don't have to use only console commands for basic things.
