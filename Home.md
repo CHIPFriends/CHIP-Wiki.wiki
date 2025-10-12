@@ -15,7 +15,7 @@
 
 This wiki is for the user community of Next Thing Co's CHIP single-board computer. All are welcome. Anonymous edits are not allowed, but you can create an account for yourself. Before creating an account, please read [[our high-tech anti-bot captcha]] all the way to the end. Then create an account for yourself, use the same username as you have on NTC's message board, and start adding content!
 
-Please review the [Guidelines] before contributing.
+Please review the [[Guidelines]] before contributing.
 
 Consult the [GitHub Docs Using Wikis Section](https://docs.github.com/en/communities/documenting-your-project-with-wikis) for information on using the wiki software. Or email the wiki administrators at [chip-community-admins@lists.ourproject.org](mailto:chip-community-admins@lists.ourproject.org)
 
@@ -27,7 +27,7 @@ The following are good places to start looking for information, or you can look 
 * [[Care and Feeding]] - NOT JUST FOR BEGINNERS: Dos and don'ts for keeping you and your CHIP healthy and sane.
 * [Documentation](https://chipfriends.github.io/docs/) - [CHIP](https://chipfriends.github.io/docs/chip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/chip_docs.pdf)), [DIP](https://chipfriends.github.io/docs/dip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/dip_docs.pdf)), [PocketCHIP](https://chipfriends.github.io/docs/pocketchip.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/pocketchip_docs.pdf)), [CHIP Pro](https://chipfriends.github.io/docs/chip_pro.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/chip_pro_docs.pdf)), and [Gadget](https://chipfriends.github.io/docs/gadget.html)([pdf](https://github.com/xtacocorex/ntc_chip_docs/raw/master/gadget_docs.pdf)) from NTC 
 * [[Turn it on]] - How to start it up for the first time!
-* [[Troubleshooting]] - CHIP not boot? Scrambled video? Smoke and flames? Here's how others solved similar problems.
+* [[Troubleshooting]] - CHIP not booting? Scrambled video? Smoke and flames? Here's how others solved similar problems.
 * [[You don't have a TV?]] - Use a VNC server running on CHIP as a remote display so you don't have to use only console commands for basic things.
 * [[Glossary]] - Terms and abbreviations that are common among CHIPsters. Give it a skim even if you know the vocabulary just to get CHIPsters usage.
 * [[Easy Projects]] - Simple things to try that don't require Mad Skillz.
@@ -36,24 +36,24 @@ The following are good places to start looking for information, or you can look 
 # SOFTWARE
 Finding, comparing, installing applications and software for C.H.I.P, C.H.I.P.Pro and PocketCHIP
 
-* [Installing software](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Installing_software) - Need some apps? Want to install a favorite emulator or a web browser? Learn to use Debian's package management tool.
-* [Compatible games and emulators list](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Compatible_games_and_emulators_list) - Everyone love games. This list will help you to know what you can run on your C.H.I.P. or PocketC.H.I.P.
+* [[Installing software]] - Need some apps? Want to install a favorite emulator or a web browser? Learn to use Debian's package management tool.
+* [[Compatible games and emulators list]] - Everyone love games. This list will help you to know what you can run on your C.H.I.P. or PocketC.H.I.P.
 
 # GET LIVE HELP
-* [Online Chats](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Chats) - Other places you can get help and chat to like minded people
+* [[Online Chats]] - Other places you can get help and chat to like minded people
 * [NTC's CHIP Message Board](https://web.archive.org/web/20200218072013/https://bbs.nextthing.co/) - VERY valuable resource for asking questions and having discussions. BBS has finally died. Folks have archived the bbs, see the Archive page linked to above..
-* [ChipCommunity Sub-Reddit](https://web.archive.org/web/20200218072013/https://www.reddit.com/r/ChipCommunity) - Dedicated resource for asking questions about C.H.I.P and PocketC.H.I.P.
-* [LinuxQuestions.org](https://web.archive.org/web/20200218072013/http://www.linuxquestions.org/) - Has a specific subforum for [General Linux Software Questions](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-software-2/) and one for [Hardware related questions for Embedded and Single Board Computers](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-embedded-and-single-board-computer-78/)
-* [Ubuntu Forums](https://web.archive.org/web/20200218072013/http://www.ubuntuforums.org/) - Get help in the [Ubuntu/Debian BASED subforum](https://web.archive.org/web/20200218072013/https://ubuntuforums.org/forumdisplay.php?f=452)
+* [ChipCommunity Sub-Reddit](https://www.reddit.com/r/ChipCommunity) - Dedicated resource for asking questions about C.H.I.P and PocketC.H.I.P.
+* [LinuxQuestions.org](http://www.linuxquestions.org/) - Has a specific subforum for [General Linux Software Questions](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-software-2/) and one for [Hardware related questions for Embedded and Single Board Computers](https://web.archive.org/web/20200218072013/https://www.linuxquestions.org/questions/linux-embedded-and-single-board-computer-78/)
+* [Ubuntu Forums](http://www.ubuntuforums.org/) - Get help in the [Ubuntu/Debian BASED subforum](https://ubuntuforums.org/forumdisplay.php?f=452)
 
 # HOW TO
 Collective wisdom on how to get things done.
 
-* [Contribute to the Wiki](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Contribute_to_the_Wiki) - it's not hard, but it is a little different than the message board.
-* [Power](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Power) - how to power CHIP and its peripherals.
+* [[Contribute to the Wiki]] - it's not hard, but it is a little different than the message board.
+* [[Power]] - how to power CHIP and its peripherals.
 
 ## Flashing and configuring CHIP & pro
-* [Flash from command line](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Flash_from_command_line) - Flashing CHIP from the command line
+* [[Flash from command line]] - Flashing CHIP from the command line
 * [Flashing Buildroot Image from Ubuntu](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Flashing_Buildroot_Image_from_Ubuntu) - Flashing CHIP Pro Buildroot Image from Ubuntu
 * [Startup Program with Buildroot](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/Startup_Program_with_Buildroot) - Startup Program with Buildroot
 * [U-Boot Environment](https://web.archive.org/web/20200218072013/http://www.chip-community.org/index.php/U-Boot_Environment) - Working with U-Boot environment variables after boot
