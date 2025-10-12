@@ -1,4 +1,3 @@
-# Care and Feeding
 Tips for keeping your CHIP healthy, wealthy, and wise. It is strongly recommended you go through this material.
 
 If you haven't gotten your CHIP connected to your local network, see [[Turn it on]]. Then come back here and follow these steps.
@@ -6,7 +5,7 @@ If you haven't gotten your CHIP connected to your local network, see [[Turn it o
 If your CHIP is not working well enough, see [[Troubleshooting]].
 
 
-## Shutdown
+# Shutdown
 CHIP's operating system is Linux. Linux, like all modern operating systems, should be shut down in an orderly way. Simply removing power abruptly can lead to filesystem corruption of CHIP's flash-based disk.
 
 * If you are using CHIP's graphical user interface, click the gear icon in the upper right and select "shutdown" and wait for the power LED to turn itself off.
@@ -18,7 +17,7 @@ and wait for the power LED to turn itself off.
 
 * [Blink](https://github.com/fordsfords/blink/tree/gh-pages) - program that blinks CHIP's status LED to indicate system health, and monitors the reset button to perform an orderly shutdown.
 
-## Power
+# Power
 By far the most common problem that CHIP users face is finding a reliable source of power. 
 
 | :zap:       Inadequate power leads to sudden shutdowns of CHIP!  |
@@ -43,14 +42,14 @@ Another good solution is the [Queso board](https://web.archive.org/web/202011112
 See the [[Power]] page for more detailed information.
 
 
-## Wireless Speed and Reliability
+# Wireless Speed and Reliability
 Many have reported that CHIP's wireless experiences slowness and even unreliability. This can be fixed.
 
 See [https://github.com/fordsfords/wlan_pwr/tree/gh-pages](https://github.com/fordsfords/wlan_pwr/tree/gh-pages) for one solution.
 
 
 
-## Security
+# Security
 Out of the box, CHIP has two accounts pre-installed: "root" and "chip". Both have the password "chip" and are accessible over WIFI. Even if your WIFI network is password protected, it is a good idea for you to secure your CHIP. Here are some commands you can enter from a terminal window to help. They should be entered exactly as shown (use cut-and-paste).
 
 
@@ -66,7 +65,7 @@ This disallows anyone from logging directly into the root account, including usi
 
 In addition, there are times that security vulnerabilities are discovered in Linux. So you should periodically [Update CHIP Software](https://github.com/CHIPFriends/CHIP-Wiki/wiki/Care-and-Feeding#update-chip-software)
 
-## Update CHIP Software
+# Update CHIP Software
 Note: As of July 2018 the Next Thing Co. update repositories are offline. To use the archived mirrors you must edit the sources list file to point to one of the archives. [related forum post](https://web.archive.org/web/20201111233745/https://bbs.nextthing.co/t/planning-for-the-inevitable/19958) [JF Possibilities' instructions page](http://chip.jfpossibilities.com/chip/debian/)
 
 
