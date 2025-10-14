@@ -3,9 +3,7 @@
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 (source: https://web.archive.org/web/20200208034419/http://www.chip-community.org:80/index.php/Chats)
 
-# Chats
-
-## Discord
+# Discord
 
 A number of formerly active forum members now hang out in [The Board
 Room](https://discord.gg/b8jd2wZ).
@@ -17,7 +15,7 @@ There's also a quieter [Discord - NTC
 unofficial](https://discord.gg/dX924BJ)
 that's aimed more at ongoing CHIP related discussion.
 
-## Slack
+# Slack
 
 There's a [Chipsters Slack
 channel](https://slofile.com/slack/chipster)
@@ -25,7 +23,7 @@ although this is quieter now (most conversation moved to
 [Discord](#Discord)). You can occasionally find ex members of NTC staff
 there.
 
-## IRC
+# IRC
 
 There's an official(ish) Internet Relay Chat (IRC) channel at
 irc.freenode.net called \#chipsters. There is a [web
@@ -39,7 +37,7 @@ In addition to going with a browser, you can also use dedicated IRC
 software to go to Freenode. There are many IRC clients available, both
 GUI and command line. Examples are IRCII, irssi, weechat and xchat.
 
-## Facebook
+# Facebook
 
 There's a facebook group at [CHIP Single Board
 Computer](https://www.facebook.com/groups/254786828669863/)
