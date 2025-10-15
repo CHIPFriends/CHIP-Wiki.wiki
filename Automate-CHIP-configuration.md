@@ -49,9 +49,9 @@ Buildroot is a cross-compiling system for making custom Linux operating
 system images and may be used with CHIP. For more information on
 Buildroot and using it with CHIP, see:
 
-  - [https://buildroot.org/](https://web.archive.org/web/20200223182419/https://buildroot.org/)
-  - [http://docs.getchip.com/chip.html\#flash-chip-firmware](https://web.archive.org/web/20200223182419/http://docs.getchip.com/chip.html#flash-chip-firmware)
-  - [https://github.com/NextThingCo/CHIP-buildroot](https://web.archive.org/web/20200223182419/https://github.com/NextThingCo/CHIP-buildroot)
+  - [https://buildroot.org/](https://buildroot.org/)
+  - [[http://docs.getchip.com/chip.html\#flash-chip-firmware](https://chipfriends.github.io/docs/chip.html#flash-chip-firmware)](https://chipfriends.github.io/docs/chip.html#flash-chip-firmware)
+  - [https://github.com/Project-chip-crumbs/CHIP-buildroot](https://github.com/Project-chip-crumbs/CHIP-buildroot)
 
 **Please note that as of 2016-11-19, there are some issues that need to
 be addressed when using CHIP-buildroot. Please see the forum thread
