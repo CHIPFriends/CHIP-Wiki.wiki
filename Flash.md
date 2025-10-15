@@ -5,79 +5,10 @@
 
 (source: https://web.archive.org/web/20201111222148/http://www.chip-community.org/index.php/Flash)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Flash
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 CHIP uses flash memory as a solid-state disc replacement. It is based on
 NAND technology.
 
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Extend
-    life](#Extend_life)
-      - [1.1 Create
-        ramdisk for application
-        logging](#Create_ramdisk_for_application_logging)
-      - [1.2
-        Minimize syslog
-        chattiness](#Minimize_syslog_chattiness)
-          - [1.2.1
-            rsyslogd-2007: action 'action 17'
-            suspended](#rsyslogd-2007:_action_.27action_17.27_suspended)
-          - [1.2.2
-            Login/logout](#Login.2Flogout)
-          - [1.2.3
-            Read-Only Root
-            Filesystem](#Read-Only_Root_Filesystem)
-
-
-
-## Extend life
+# Extend life
 
 All flash memory has a limited lifetime. Flash is best used in a "read
 frequently, write rarely" model because repeated writing tends to "wear
@@ -87,7 +18,7 @@ speed.)
 Here are some steps to extend the life of CHIP's flash by minimizing
 writes to it.
 
-### Create ramdisk for application logging
+## Create ramdisk for application logging
 
 Thanks to [MEitelwein's
 project](https://web.archive.org/web/20201111222148/https://github.com/MEitelwein/S0-Logger)
@@ -148,9 +79,9 @@ post](https://web.archive.org/web/20201111222148/https://bbs.nextthing.co/t/mini
 
   
 
-### Minimize syslog chattiness
+## Minimize syslog chattiness
 
-#### rsyslogd-2007: action 'action 17' suspended
+### rsyslogd-2007: action 'action 17' suspended
 
 Due to a bug in Linux syslog, CHIP's /var/log/messages file will
 sometime start filling up with once-per-minute messages of the form
@@ -185,7 +116,7 @@ I haven't seen the message since.
 
   
 
-#### Login/logout
+### Login/logout
 
 By default, Linux writes a number of log messages to /var/log/daemon.log
 every time you log into CHIP and log back out. Here's an example of one
@@ -208,7 +139,7 @@ reboot.
 
   
 
-#### Read-Only Root Filesystem
+### Read-Only Root Filesystem
 
 Steps below (tested on headless 4.4 chip with Debian Jessie) will
 reconfigure root filesystem to be read-only @ boot. Inspired by
