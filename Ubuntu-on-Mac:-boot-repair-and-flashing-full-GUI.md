@@ -199,7 +199,7 @@ sudo ./chip-update-firmware.sh -d -b stable-gui -f
 
 # GUI Test
 - Connect a TV to CHIP's composite video. Connect a powered hub to CHIP's USB. Connect a keyboard and mouse to the powered hub. Connect power to CHIP's micro USB.
-Bootup message should scroll on TV. Finally, the CHIP GUI should appear. [[Connect to WIFI]]. Browse to [https://bbs.nextthing.co](https://web.archive.org/web/20200217082634/https://bbs.nextthing.co/) and tell everybody in all upper-case, "IT'S ALIVE!!!". Laugh maniacally at the awesome power your $9 bought.
+Bootup message should scroll on TV. Finally, the CHIP GUI should appear. [Connect to WIFI](https://chipfriends.github.io/docs/chip.html#connect-to-wifi). Browse to [https://bbs.nextthing.co](https://web.archive.org/web/20200217082634/https://bbs.nextthing.co/) and tell everybody in all upper-case, "IT'S ALIVE!!!". Laugh maniacally at the awesome power your $9 bought.
 
 
 
