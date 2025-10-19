@@ -2,73 +2,12 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Booting a new kernel and rootfs via NFS
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1 This is of
-    no interest to people using CHIP as a debian
-    box.](#This_is_of_no_interest_to_people_using_CHIP_as_a_debian_box.)
-  - [2 My
-    Uboot:](#My_Uboot:)
-  - [3 To do any
-    real kernel hacking or development you must use a serial
-    cable.](#To_do_any_real_kernel_hacking_or_development_you_must_use_a_serial_cable.)
-  - [4 Secret - if
-    you want to boot another linux
-    system](#Secret_-_if_you_want_to_boot_another_linux_system)
-
-
 
 ## This is of no interest to people using CHIP as a debian box.
 
 I have not changed the uboot. I get the impression that earlier chips
 may have had an different version.
-
-  
 
 ## My Uboot:
 
@@ -79,8 +18,6 @@ arm-linux-gnueabihf-gcc (crosstool-NG linaro-1.13.1-4.9-2014.09 - Linaro
 GCC 4.9-2014.09) 4.9.2 20140904 (prerelease) GNU ld (crosstool-NG
 linaro-1.13.1-4.9-2014.09 - Linaro GCC 4.9-2014.09) 2.24.0.20140829
 Linaro 2014.09 Some NFS steps
-
-  
 
 ## To do any real kernel hacking or development you must use a serial cable.
 
@@ -179,8 +116,6 @@ startup in uboot by pressing a key. Then type:
 And being a buildroot system it will boot and shutdown very fast,
 especially compared with Debian, still sitting in your flash.
 
-  
-
 ## Secret - if you want to boot another linux system
 
 If you really wanted to, you can unpack any rootfs into your nfs root
@@ -188,8 +123,4 @@ dir tree. Then you could debug say an new kernel running an existing
 filesystem like say Debian. You can have either or both the kernel and
 the rootfs on the nfs, and the other out of flash. It just takes uboot
 configuration setup.
-
-
-
-
 

@@ -2,79 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20201112040029/http://www.chip-community.org/index.php/Setting\_up\_text\_mode\_on\_PocketCHIP\_4.3)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Setting up text mode on PocketCHIP 4.3
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1
-    Introduction](#Introduction)
-  - [2 Upgrade the
-    system](#Upgrade_the_system)
-  - [3 Enable the
-    SSH server for easier
-    setup](#Enable_the_SSH_server_for_easier_setup)
-  - [4 Disabling
-    graphical login](#Disabling_graphical_login)
-  - [5 Getting the
-    keyboard to work](#Getting_the_keyboard_to_work)
-  - [6 Installing
-    locales](#Installing_locales)
-  - [7 Change the
-    console font](#Change_the_console_font)
-  - [8 Add
-    additional stuff](#Add_additional_stuff)
-  - [9 How to
-    access graphical environment
-    again?](#How_to_access_graphical_environment_again.3F)
-
-
 
 ## Introduction
 
@@ -222,8 +152,4 @@ If you want to start the graphical environment **by default** again, you
 can enable it like this:
 
     sudo systemctl set-default graphical.target
-
-
-
-
 

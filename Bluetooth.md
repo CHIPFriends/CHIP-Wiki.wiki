@@ -2,95 +2,27 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20190108074222/http://www.chip-community.org:80/index.php/Bluetooth)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Bluetooth
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Pairing a
-    Device](#Pairing_a_Device)
-      - [1.1
-        Changing the Name of CHIP's Bluetooth
-        Device](#Changing_the_Name_of_CHIP.27s_Bluetooth_Device)
-  - [2 How To
-    Connect to a Bluetooth
-    Speaker](#How_To_Connect_to_a_Bluetooth_Speaker)
-      - [2.1 CHIP
-        with Desktop](#CHIP_with_Desktop)
-      - [2.2
-        Headless](#Headless)
-      - [2.3
-        PocketCHIP](#PocketCHIP)
-  - [3 Stack
-    API](#Stack_API)
-
-
 
 ## Pairing a Device
 
   - **[From the command
-    line](https://web.archive.org/web/20190108074222/http://docs.getchip.com/chip.html#connecting-bluetooth-devices)
-    [archive](https://web.archive.org/web/20190108074222/http://chip.jfpossibilities.com/docs/chip.html#connecting-bluetooth-devices)
-    [archive](https://web.archive.org/web/20190108074222/http://chip.lotek.fr/docs.getchip.com/chip.html#connecting-bluetooth-devices)**
+    line](https://chipfriends.github.io/docs/chip.html#connecting-bluetooth-devices)
+    [archive](http://chip.jfpossibilities.com/docs/chip.html#connecting-bluetooth-devices)
+    [archive](http://chip.lotek.fr/docs.getchip.com/chip.html#connecting-bluetooth-devices)**
     - How to initiate a pairing request from C.H.I.P.
   - **[From the
-    GUI](https://web.archive.org/web/20190108074222/http://docs.getchip.com/chip.html#bluetooth)
-    [archive](https://web.archive.org/web/20190108074222/http://chip.jfpossibilities.com/docs/chip.html#bluetooth)
-    [archive](https://web.archive.org/web/20190108074222/http://chip.lotek.fr/docs.getchip.com/chip.html#bluetooth)**
+    GUI](https://chipfriends.github.io/docs/chip.html#bluetooth)
+    [archive](http://chip.jfpossibilities.com/docs/chip.html#bluetooth)
+    [archive](http://chip.lotek.fr/docs.getchip.com/chip.html#bluetooth)**
     - How to initiate a pairing request from C.H.I.P.
 
 If you want to initiate the pairing request from the other device, use
 the following steps:
 
   - From a command shell:
-
-
 
     $ sudo bluetoothctl
     [bluetooth]# power on
@@ -103,8 +35,6 @@ the following steps:
 `[CHG] Device xx:xx:xx:xx:xx:xx Connected: yes`
 
   - Exit from the Bluetooth API
-
-
 
     [bluetooth]# exit
 
@@ -154,8 +84,6 @@ afterwards:
     devices. You’ll need to find your speaker among them. You want the
     MAC address, which is in brackets. A sample output for a single
     speaker is
-
-
 
     chip@chip:~$ bt-adapter -d
     Searching...
@@ -229,8 +157,6 @@ I am French so forgive if I make mistakes
     `[General]Enable=Source,Sink,Média,Socket`
 4.  Enter these commands
 
-
-
     bluetoothctl
     power on
     agent on
@@ -264,11 +190,7 @@ It is *far easier* to interact with the bluetooth service using the
 *bluez tools* via a script, a system(2) call, or a popen(3) call. The
 following man pages will prove useful:
 
-  - [bt-adapter.1](https://web.archive.org/web/20190108074222/http://manpages.ubuntu.com/manpages/trusty/man1/bt-adapter.1.html)
-  - [bt-input.1](https://web.archive.org/web/20190108074222/http://manpages.ubuntu.com/manpages/trusty/man1/bt-input.1.html)
-  - [bt-device.1](https://web.archive.org/web/20190108074222/http://manpages.ubuntu.com/manpages/trusty/man1/bt-device.1.html)
-
-
-
-
+  - [bt-adapter.1](http://manpages.ubuntu.com/manpages/trusty/man1/bt-adapter.1.html)
+  - [bt-input.1](http://manpages.ubuntu.com/manpages/trusty/man1/bt-input.1.html)
+  - [bt-device.1](http://manpages.ubuntu.com/manpages/trusty/man1/bt-device.1.html)
 

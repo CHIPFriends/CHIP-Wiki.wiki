@@ -2,44 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # A new kernel and device tree: rd235b
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 April 16 2016(renzo)
 
@@ -101,9 +64,7 @@ If you want to revert back to tha NTC kernel type:
 
 Nothing is hidden.
 
-Follow the instructions provided in the posting [Compile the Linux
-kernel for Chip: my personal
-HOWTO](/web/20200214091923/http://www.chip-community.org/index.php/Compile_the_Linux_kernel_for_Chip:_my_personal_HOWTO "Compile the Linux kernel for Chip: my personal HOWTO").
+Follow the instructions provided in the posting [[Compile the Linux kernel for Chip: my personal HOWTO]].
 
 Apply the following changes.
 
@@ -113,8 +74,6 @@ Apply the following changes.
     the tar file) to ./arch/arm/boot/dts/sun5i-r8-chip.dts (in the
     kernel tree)
   - download and apply the following patch:
-
-
 
     $ wget http://www.raspibo.org/renzo/spi-sun4i.patch
     $ patch -p 1 < spi-sun4i.patch
@@ -128,8 +87,4 @@ This patch combines previous patches by:
     [http://lists.infradead.org/pipermail/linux-arm-kernel/2014-April/244305.html](https://web.archive.org/web/20200214091923/http://lists.infradead.org/pipermail/linux-arm-kernel/2014-April/244305.html)
 
 Thank you to both developers.
-
-
-
-
 

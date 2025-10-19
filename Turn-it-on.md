@@ -20,7 +20,7 @@ You will need:
 *   WIFI network.
 *   A monitor and appropriate cabling. One of:
     *   A TV that accepts composite video.
-        *   Composite video cable. Hopefully you got [NTC's $5 cable](https://web.archive.org/web/20201112015927/http://getchip.com/pages/things). Many video cameras have the same kind of cable, but is wired differently. People have reported mixed results.
+        *   Composite video cable. Hopefully you got [NTC's $5 cable](http://getchip.com/pages/things). Many video cameras have the same kind of cable, but is wired differently. People have reported mixed results.
     *   VGA Monitor
         *   VGA [DIP](https://github.com/CHIPFriends/CHIP-Wiki/wiki/DIPs) and VGA cable
     *   HDMI monitor

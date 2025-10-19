@@ -2,88 +2,13 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20201111221144/http://www.chip-community.org/index.php/Hardware\_Information)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Hardware Information
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
 CHIP is often used in embedded applications where it interacts with the
 outside world via sensors and controls via specialized communications
 buses (I2C, SPI) and via General Purpose Input/Output lines (GPIO).
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1
-    Diodes](#Diodes)
-  - [2
-    AXP209](#AXP209)
-  - [3
-    Flash](#Flash)
-  - [4
-    GPIO](#GPIO)
-  - [5 I2C
-    Bus](#I2C_Bus)
-  - [6 SPI
-    Bus](#SPI_Bus)
-  - [7
-    UARTs](#UARTs)
-      - [7.1 UART
-        1](#UART_1)
-      - [7.2 UART
-        2](#UART_2)
-  - [8 Pin
-    overview](#Pin_overview)
-
-
-
-  
 
 ## Diodes
 
@@ -94,23 +19,17 @@ to a 3.3V GPIO can lead to damage to CHIP. [The
 answer](https://web.archive.org/web/20201111221144/https://bbs.nextthing.co/t/how-to-have-chip-control-a-relay-module/9009/23?u=fordsfords)
 led to a somewhat in-depth description of diodes.
 
-  
-
 ## AXP209
 
 The AXP209 power controller is described in the page
-[AXP209](/web/20201111221144/http://www.chip-community.org/index.php/AXP209 "AXP209").
-
-  
+[[AXP209]].
 
 ## Flash
 
 CHIP uses flash memory, based on NAND technology, as a solid-state hard
 disk. See
-[Flash](/web/20201111221144/http://www.chip-community.org/index.php/Flash "Flash")
+[[Flash]]
 for more information.
-
-  
 
 ## GPIO
 
@@ -123,14 +42,11 @@ There are multiple classes of GPIO lines:
 
   - CSI - GPIO lines handled directly by CHIP's CPU.
   - XIO - Expanded GPIO lines handled by a [PCF8574A
-    device](https://web.archive.org/web/20201111221144/http://www.ti.com/lit/ds/symlink/pcf8574a.pdf),
+    device](http://www.ti.com/lit/ds/symlink/pcf8574a.pdf),
     connected to the CPU via I2C bus.
   - ...
 
-For detailed information on the usage of GPIO lines, see [GPIO
-Info](/web/20201111221144/http://www.chip-community.org/index.php/GPIO_Info "GPIO Info").
-
-  
+For detailed information on the usage of GPIO lines, see [[GPIO Info]].
 
 ## I2C Bus
 
@@ -195,7 +111,7 @@ make it work. The forum message to peruse is:
 with details showing up earlier in the thread. (The info is a bit
 scattered and needs to be summarized here, ideally with a DTBO.)
 (Update: the thread can be read in the wayback machine starting at
-[https://web.archive.org/web/20180918215705/https://bbs.nextthing.co/t/second-serial-port/4163/7](https://web.archive.org/web/20201111221144/https://web.archive.org/web/20180918215705/https://bbs.nextthing.co/t/second-serial-port/4163/7))
+[https://web.archive.org/web/20180918215705/https://bbs.nextthing.co/t/second-serial-port/4163/7](https://web.archive.org/web/20180918215705/https://bbs.nextthing.co/t/second-serial-port/4163/7))
 
 ## Pin overview
 
@@ -215,8 +131,6 @@ Information in the table is:
     connected.
   - GPIO: the GPIO line name for the pin, when three numbers are shown
     (e.g. 408/1016/1013) they refer to
-
-
 
 ``` 
   kernel 4.3/4.4.11/4.4.13 respectively.
@@ -252,8 +166,6 @@ The U13-connector:
 |  123 |     D5 |          PD27 (I/O) / LCD\_VSYNC | LCD-VSYNC |  37 | 38  | LCD-HSYNC         | PD26 (I/O) / LCD\_HSYNC            | B8     | 122  |
 |      |        |                           Ground |       GND |  39 | 40  | LCD-DE            | PD25 (I/O) / LCD\_DE               | H8     | 121  |
 
-  
-
 The U14-connector:
 
 |          GPIO | R8 pin |                                        Description |     Name | Pin | Pin | Name     | Description                                        | R8 pin | GPIO          |
@@ -278,8 +190,4 @@ The U14-connector:
 |           136 |     H7 |           PE8 (I/O) / CSI\_D4 / TS\_D4 / SDC2\_CMD |    CSID4 |  35 | 36  | CSID5    | PE9 (I/O) / CSI\_D5 / TS\_D5 / SDC2\_CLK           | B10    | 137           |
 |           138 |     D2 |          PE10 (I/O) / CSI\_D6 / TS\_D6 / UART1\_TX |    CSID6 |  37 | 38  | CSID7    | PE11 (I/O) / CSI\_D7 / TS\_D7 / UART1\_RX          | D7     | 139           |
 |               |        |                                             Ground |      GND |  39 | 40  | GND      | Ground                                             |        |               |
-
-
-
-
 

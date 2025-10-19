@@ -2,87 +2,23 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Kernel 4.4 with SPI and 1-wire
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 I wanted to build my own Kernel based on the NTC 4.4.11 version but with
 some additional devices enabled, specifically 1-wire temperature sensors
 and SPI. This page captures the steps I took. There's nothing really new
 here, it's just a compilation of what other smart folks have done before
-me. You will need to follow the details from [Compile the Linux kernel
-for
-CHIP](/web/20200208033148/http://www.chip-community.org/index.php/Compile_the_Linux_kernel_for_CHIP "Compile the Linux kernel for CHIP")
+me. You will need to follow the details from [[Compile the Linux kernel for CHIP]]
 but adapt them to 4.4 as described below. Thank you to renzo,
 danjperron, brettcvz, and others for blazing the trail\!
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Kernel
-    config](#Kernel_config)
-  - [2 Patching the
-    kernel](#Patching_the_kernel)
-  - [3 Device tree
-    to enable SPI](#Device_tree_to_enable_SPI)
-  - [4 Device tree
-    to enable I2C1](#Device_tree_to_enable_I2C1)
-  - [5 Compiling
-    the kernel](#Compiling_the_kernel)
-  - [6
-    Rebooting](#Rebooting)
-
-
 
 ## Kernel config
 
   - check out the \`debian/4.4.11-ntc-1\` branch
   - assuming you have a chip running 4.4.11-ntc-1 get
     \`/boot/config-4.4.11-ntc\`, and if you don't:
-    [https://www.dropbox.com/s/pqnrad3s3sy6j0f/config-4.4.11-ntc](https://web.archive.org/web/20200208033148/https://www.dropbox.com/s/pqnrad3s3sy6j0f/config-4.4.11-ntc)
+    [https://www.dropbox.com/s/pqnrad3s3sy6j0f/config-4.4.11-ntc](https://www.dropbox.com/s/pqnrad3s3sy6j0f/config-4.4.11-ntc)
   - the changes to the config I made are:
-
-
 
     > diff config-4.4.11-ntc CHIP-linux/.config
     39c39
@@ -120,7 +56,7 @@ danjperron, brettcvz, and others for blazing the trail\!
 ## Patching the kernel
 
   - I applied the SPI driver patch described in
-    [https://patchwork.kernel.org/patch/5726181/](https://web.archive.org/web/20200208033148/https://patchwork.kernel.org/patch/5726181/)
+    [https://patchwork.kernel.org/patch/5726181/](https://patchwork.kernel.org/patch/5726181/)
   - In case you wonder, the patch to honor the SPI clock rate that was
     needed for kernel 4.3 is already in the 4.4. sources, so no need to
     apply anything.
@@ -128,12 +64,10 @@ danjperron, brettcvz, and others for blazing the trail\!
 ## Device tree to enable SPI
 
   - the original NTC device tree source can be found here:
-    [https://github.com/NextThingCo/CHIP-linux/blob/debian/4.4.11-ntc-1/arch/arm/boot/dts/sun5i-r8-chip.dts](https://web.archive.org/web/20200208033148/https://github.com/NextThingCo/CHIP-linux/blob/debian/4.4.11-ntc-1/arch/arm/boot/dts/sun5i-r8-chip.dts)
+    [https://github.com/Project-chip-crumbs/CHIP-linux/blob/debian/4.4.11-ntc-1/arch/arm/boot/dts/sun5i-r8-chip.dts](https://github.com/Project-chip-crumbs/CHIP-linux/blob/debian/4.4.11-ntc-1/arch/arm/boot/dts/sun5i-r8-chip.dts)
     or, in your kernel source tree in
     'CHIP-linux/arch/arm/boot/dts/sun5i-r8-chip.dts'
   - I made the following changes to enable the SPI pins:
-
-
 
     diff --git a/arch/arm/boot/dts/sun5i-r8-chip.dts b/arch/arm/boot/dts/sun5i-r8-chip.dts
     index f894cb5..c48477d 100644
@@ -237,8 +171,6 @@ days seem to support. Just leave the clock-frequency line off to run at
   - I used the following script to copy everything to chip, of course
     you will want to change SUFF and CHIP
 
-
-
     #! /bin/bash
     SUFF=tve1
     CHIP=chip1
@@ -253,8 +185,4 @@ days seem to support. Just leave the clock-frequency line off to run at
 
 I rebooted into the uboot console and ran "editenv bootcmd" and changed
 zImage to vmlinuz-4.4.11-tve1 and then booted.
-
-
-
-
 

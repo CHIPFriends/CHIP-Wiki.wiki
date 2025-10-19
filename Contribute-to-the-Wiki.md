@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200208065945/http://www.chip-community.org:80/index.php/Contribute\_to\_the\_Wiki)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Contribute to the Wiki
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 This is not an exhaustive description of all features. It is intended to
 get you reasonably productive with mediwiki. As with many sophisticated
@@ -64,48 +25,10 @@ Similarly, if you see somebody else's page that you want to edit, don't
 ask for permission. You don't need permission; all you need is an idea
 for improving it.
 
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Create an
-    account](#Create_an_account)
-  - [2 Page
-    names](#Page_names)
-  - [3 Creating a
-    new page](#Creating_a_new_page)
-  - [4 Links to
-    other wiki pages](#Links_to_other_wiki_pages)
-  - [5 External
-    links](#External_links)
-  - [6
-    Sections](#Sections)
-      - [6.1
-        Sub-sections](#Sub-sections)
-  - [7 Bullet
-    lists](#Bullet_lists)
-  - [8 Itallics and
-    bold](#Itallics_and_bold)
-  - [9 Fixed-width
-    font](#Fixed-width_font)
-
-
-
-  
-
 # Create an account
 
-There's a trick to it. Read [our high-tech anti-bot
-captcha](/web/20200208065945/http://www.chip-community.org/index.php/Our_high-tech_anti-bot_captcha "Our high-tech anti-bot captcha")
+There's a trick to it. Read [[Our high-tech anti-bot captcha]]
 page ALL the way to the end.
-
-  
 
 # Page names
 
@@ -113,14 +36,11 @@ Every page has a name. For example, this page is named "Contribute to
 the Wiki". Page names must be unique (i.e. you can't have two pages with
 the same name).
 
-  
-
 # Creating a new page
 
 Start by finding a page that you want to link to the new page. For
 example, if you want to create a new "how to" page, start by editing the
-[Main
-Page](/web/20200208065945/http://www.chip-community.org/index.php/Main_Page "Main Page")
+[[Main Page]]
 and creating a link to your page. Follow the general model with the
 existing links. Think of a good page name, like maybe "How to make a
 death ray with CHIP", and code it like this:
@@ -133,15 +53,12 @@ Which comes out like this:
 
 **Save the page** and scroll down to your new entry. Is the link colored
 blue? Somebody beat you to that name. Go ahead and click it to see that
-person's take on death rays. Then re-edit the [Main
-Page](/web/20200208065945/http://www.chip-community.org/index.php/Main_Page "Main Page")
+person's take on death rays. Then re-edit the [[Main Page]]
 and try a different name.
 
 But if the link is red, it means that there is no existing page by that
 name. Click the red link to create the page. (Do me a favor and don't
 create that particular page.)
-
-  
 
 # Links to other wiki pages
 
@@ -166,8 +83,6 @@ clicking the red link lets you create that page. But if you meant to
 link to an existing page, then it should have been blue. Check the exact
 spelling.
 
-  
-
 # External links
 
 For links to web pages external to this wiki, the easiest way is to just
@@ -183,8 +98,6 @@ Which comes out like this:
 
 Note that if you mis-type the URL, it will not show up red. Best to
 cut-and-paste it.
-
-  
 
 # Sections
 
@@ -205,8 +118,6 @@ Alternatively, maybe you do want one, but you want it in a different
 place. In that case, include this line in the spot where you want the
 table:
 
-  
-
 ## Sub-sections
 
 A main section can be further broken down into sub-sections by using
@@ -216,8 +127,6 @@ coded like this:
 You can have sub-sub-sections by using triple equals signs, etc. I'm not
 sure how far you can go, but I can't imagine needing more than three
 levels of nesting.  :-)
-
-  
 
 # Bullet lists
 
@@ -239,16 +148,12 @@ Which comes out like this:
       - RPi
       - CHIP
 
-  
-
 # Itallics and bold
 
 Use double single-quote marks for itallics, and triple single-quote
 marks for bold, and quintiple (5) for both:
 
 Which comes out like this:
-
-  
 
 # Fixed-width font
 
@@ -261,8 +166,4 @@ Which comes out like this:
 
 Note that this also prevents mediawiki from interpreting markup (e.g.
 the URL is not clickable).
-
-
-
-
 

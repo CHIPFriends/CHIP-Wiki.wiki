@@ -2,44 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # HOW-TO compile Chip's Linux kernel and modules on Chip itself
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Chip is a tiny workstation. So you do not need any external hardware for
 its development platform. Software for chip can be developed on chip
@@ -61,36 +24,7 @@ problem.
 
 And it is warmly suggested to have a console cable to recover if
 something goes wrong during the boot (see how to connect a console cable
-in my previous posting [Chip9$ U-Boot: how to test a new kernel (in a
-safe
-way)](/web/20200208023248/http://www.chip-community.org/index.php/Chip9$_U-Boot:_how_to_test_a_new_kernel_\(in_a_safe_way\) "Chip9$ U-Boot: how to test a new kernel (in a safe way)")
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Step by
-    Step, get the tools to build a
-    kernel](#Step_by_Step.2C_get_the_tools_to_build_a_kernel)
-  - [2 Set up a src
-    directory and get the source
-    code](#Set_up_a_src_directory_and_get_the_source_code)
-  - [3 after the
-    long break](#after_the_long_break)
-  - [4 and now let
-    us install RTL8723BS module out-of
-    tree](#and_now_let_us_install_RTL8723BS_module_out-of_tree)
-  - [5 final steps
-    to finalize the
-    installation](#final_steps_to_finalize_the_installation)
-  - [6 That's all,
-    folks](#That.27s_all.2C_folks)
-
-
+in my previous posting [[Chip9$ U-Boot: how to test a new kernel (in a safe way)]]
 
 ## Step by Step, get the tools to build a kernel
 
@@ -136,7 +70,7 @@ Now download the kernel from git. (The following command downloads just
 the latest version of the required branch and not the entire history as
 git would usually do).
 
-    git clone --single-branch --branch debian/4.3.0-ntc-4 --depth 1 https://github.com/NextThingCo/CHIP-linux.git
+    git clone --single-branch --branch debian/4.3.0-ntc-4 --depth 1 https://github.com/Project-chip-crumbs/CHIP-linux.git
 
 then change to the CHIP-linux dir:
 
@@ -214,7 +148,7 @@ Return to the $HOME/src directory
 
 get the module's source from git (again without the whole history).
 
-    git clone --single-branch --branch debian https://github.com/NextThingCo/RTL8723BS.git
+    git clone --single-branch --branch debian https://github.com/Project-chip-crumbs/RTL8723BS.git
 
 Now, apply the debian patches and compile the module:
 
@@ -242,9 +176,7 @@ one:
     sudo cp /boot/vmlinuz-4.3.0rd235+ /boot/zImage
 
 If you have a console cable you can test the new kernel in a safe way by
-editing the boot command as explained in [Chip9$ U-Boot: how to test a
-new kernel (in a safe
-way)](/web/20200208023248/http://www.chip-community.org/index.php/Chip9$_U-Boot:_how_to_test_a_new_kernel_\(in_a_safe_way\) "Chip9$ U-Boot: how to test a new kernel (in a safe way)")
+editing the boot command as explained in [[Chip9$ U-Boot: how to test a new kernel (in a safe way)]]
 
 ## That's all, folks
 
@@ -253,8 +185,4 @@ Here it works like a charm. I hope you'll succeed, too.
 If you have your kernel src hierarchy on your chip you'll be able to add
 or remove modules and supports as you please. The only backside of this
 is that it takes 1.3GB of your flash.
-
-
-
-
 

@@ -2,57 +2,16 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223215022/http://www.chip-community.org:80/index.php/Power)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Power
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Supplying power to CHIP and its peripherals is not always easy.
 
-See [Care and
-Feeding\#Power](/web/20200223215022/http://www.chip-community.org/index.php/Care_and_Feeding#Power "Care and Feeding")
+See [[Care and Feeding]]
 for a short-and-sweet version.
 
-See [Measurements\#Power
-needs](/web/20200223215022/http://www.chip-community.org/index.php/Measurements#Power_needs "Measurements")
+See [[Measurements]]
 for careful measurements of CHIP's power needs. See [this
 post](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/t/chip-frozen-on-reboot/1396/8)
 especially for a high-resolution view of CHIP's current consumption over
@@ -64,55 +23,6 @@ and
 [leonardwong](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/users/leonardwong/activity)
 for providing much of the information consolidated here.
 
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Power
-    Designs](#Power_Designs)
-      - [1.1 Power
-        Design 1: MicroUSB and Powered
-        Hub](#Power_Design_1:_MicroUSB_and_Powered_Hub)
-      - [1.2 Power
-        Design 2: Enhanced
-        MicroUSB](#Power_Design_2:_Enhanced_MicroUSB)
-      - [1.3 Power
-        Design 3: MicroUSB Plus
-        Battery](#Power_Design_3:_MicroUSB_Plus_Battery)
-      - [1.4 Power
-        Design 4: CHG-IN](#Power_Design_4:_CHG-IN)
-      - [1.5 Power
-        Design 5: Queso](#Power_Design_5:_Queso)
-      - [1.6 Power
-        Design 6: Powered Hub
-        Only](#Power_Design_6:_Powered_Hub_Only)
-  - [2
-    Surges](#Surges)
-  - [3 AXP209 Power
-    Controller](#AXP209_Power_Controller)
-      - [3.1 Why
-        it's Harder to Power CHIP Than Other
-        SOCs](#Why_it.27s_Harder_to_Power_CHIP_Than_Other_SOCs)
-      - [3.2 AXP209
-        Current Limit Settings](#AXP209_Current_Limit_Settings)
-  - [4 Charging
-    Batteries](#Charging_Batteries)
-      - [4.1
-        Batteries in
-        Parallel](#Batteries_in_Parallel)
-  - [5 Saving
-    power](#Saving_power)
-
-
-
-  
-
 ## Power Designs
 
 Many people try to power CHIP plus its peripherals using a simple 5V USB
@@ -120,14 +30,12 @@ charger supply connected to the MicroUSB port, and find that they have
 problems with CHIP abruptly losing power (the LEDs turn off suddenly).
 There are several possible solutions, described here.
 
-  
-
 ### Power Design 1: MicroUSB and Powered Hub
 
 This requires a MicroUSB power supply that can provide at least 900 mA
 without any voltage droop or excessive noise. Remember that *[the
 ratings printed on cheap USB chargers OFTEN
-LIE](https://web.archive.org/web/20200223215022/http://www.lygte-info.dk/info/usbPowerSupplyTest%20UK.html)*,
+LIE](http://www.lygte-info.dk/info/usbPowerSupplyTest%20UK.html)*,
 so you still may need to try more than one supply before you find one
 that reliably powers CHIP. Also note that a low-quality cable can
 degrade the power of even a good-quality power supply. Multiple users
@@ -148,8 +56,6 @@ demands more power than the powered hub can supply, it won't steal power
 from CHIP. I.e. the powered hub provides CHIP with some level of
 protection from a bad USB device.
 
-  
-
 ### Power Design 2: Enhanced MicroUSB
 
 This solution consists of using NTC's ["no-limit" CHIP
@@ -168,8 +74,6 @@ into a laptop (perhaps to flash it), make sure that NO peripherals are
 attached to CHIP. No USB devices, no video boards or other "DIP" plug-on
 boards. Just naked CHIP.
 
-  
-
 ### Power Design 3: MicroUSB Plus Battery
 
 This is the same as power design 1, with the addition of a LiPo battery.
@@ -184,8 +88,6 @@ The battery also provides uninterrupted power (UPS) during loss of
 MicroUSB, either intentionally (moving the device from one room to
 another) or unintentionally (power failure).
 
-  
-
 ### Power Design 4: CHG-IN
 
 CHG-IN (pin 2 of U13) is allowed to provide up to 2.5 A (2500 mA) to
@@ -199,8 +101,6 @@ still be required.
 A battery can also be added to this solution to provide uninterrupted
 power (UPS).
 
-  
-
 ### Power Design 5: Queso
 
 The [Queso DIP
@@ -209,8 +109,6 @@ is a combination 4-port powered hub plus voltage regulator which
 supplies power to CHIP via CHG-IN, and allows the use of a much wider
 variety of power supplies with output voltages ranging from 7 to 28 V.
 If you have an old laptop supply, it will probably work.
-
-  
 
 ### Power Design 6: Powered Hub Only
 
@@ -230,12 +128,10 @@ MicroUSB, requiring the use of the "no limit" OS or the [axp209-nolim
 startup
 script](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/t/one-possible-power-solution/5103?u=fordsfords).
 
-  
-
 ## Surges
 
 According to [CHIP
-documentation](https://web.archive.org/web/20200223215022/http://docs.getchip.com/#what-39-s-it-need),
+documentation](https://chipfriends.github.io/docs/chip.html#what-39-s-it-need),
 CHIP (with no peripherals) requires 500 mA at maximum. However,
 [CapnBry](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/users/capnbry/activity)
 has **[proven with his
@@ -243,12 +139,10 @@ oscilloscope](https://web.archive.org/web/20200223215022/https://bbs.nextthing.c
 that CHIP can briefly spike at 1.1A. It appears that the AXP209's 900 mA
 limiter allows very brief spikes of current without cutting power.
 
-  
-
 ## AXP209 Power Controller
 
 CHIP has a pretty sophisticated power controller, the
-[AXP209](/web/20200223215022/http://www.chip-community.org/index.php/AXP209 "AXP209").
+[[AXP209]].
 This chip allows three separate power sources:
 
 1.  MicroUSB
@@ -273,8 +167,7 @@ memory, ethernet adapter, VGA/HDMI adapters, etc, etc. Those peripherals
 plugged into CHIP's full-size USB or into the header pin connectors
 essentially steal power from CHIP, and if the total current consumption
 rises above 900 mA, the AXP209 immediately shuts CHIP down. Note that
-the shutdown is abrupt, \*not\* graceful, which is bad (see [Care and
-Feeding\#Shutdown](/web/20200223215022/http://www.chip-community.org/index.php/Care_and_Feeding#Shutdown "Care and Feeding")).
+the shutdown is abrupt, \*not\* graceful, which is bad (see [[Care and Feeding]]).
 **It is important to use a power design that avoids AXP209 shutdowns.**
 
 The AXP also enforces a limit of 500 mA on the full-size USB port. If
@@ -282,8 +175,6 @@ you plug it into a passive USB hub, then the total current demanded by
 your USB devices must total less than 500 mA. This is true even if your
 power supply is able to cleanly supply much more. A powered hub is
 *necessary* if you have USB devices that total more than 500 mA.
-
-  
 
 ### Why it's Harder to Power CHIP Than Other SOCs
 
@@ -344,8 +235,6 @@ led them to chose a current limiter on the MicroUSB power. That limit
 has made it somewhat more challenging for CHIP users to settle on a
 power solution, as compared to the average RPi user.
 
-  
-
 ### AXP209 Current Limit Settings
 
 The following commands need to be executed as root (e.g. with "sudo").
@@ -364,8 +253,6 @@ The following commands need to be executed as root (e.g. with "sudo").
     
     # Show current value
     i2cget -y -f 0 0x34 0x30
-
-  
 
 ## Charging Batteries
 
@@ -392,7 +279,7 @@ difference is great enough, it could even lead to a fire. BBS user
 says that connecting cells in parallel will typically reduce their
 lifetimes, further advises that each cell must have its own [individual
 overcharge protection
-circuit](https://web.archive.org/web/20200223215022/http://www.lygte-info.dk/info/battery%20protection%20UK.html),
+circuit](http://www.lygte-info.dk/info/battery%20protection%20UK.html),
 and strongly advises against soldering directly to a cell in a way that
 might heat the cell, even temporarily.
 [here](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/t/aa-sized-batteries-for-c-h-i-p/8483/22?u=fordsfords)
@@ -417,14 +304,8 @@ JST-connected battery. Note that in this configuration, a Booster
 attached to CHIP's MicroUSB will *not* be charged by CHIP, even if a
 power supply is connected to CHG-IN.
 
-  
-
 ## Saving power
 
 How can you minimize power consumption by CHIP? See [this
 post](https://web.archive.org/web/20200223215022/https://bbs.nextthing.co/t/how-to-save-more-more-power/6582/5?u=fordsfords).
-
-
-
-
 

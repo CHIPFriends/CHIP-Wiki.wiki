@@ -2,51 +2,12 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200208063014/http://www.chip-community.org:80/index.php/SPI\_support)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # SPI support
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 This tutorial uses the
-[rd235a](/web/20200208063014/http://www.chip-community.org/index.php/A_new_kernel_and_device_tree:_rd235a "A new kernel and device tree: rd235a")
+[[A new kernel and device tree: rd235a]]
 kernel.
 
 In fact spi is not currently configured in the standard device tree
@@ -67,7 +28,7 @@ The mapping is the following:
     U14 pin 30 (tag CSIVSYNC) is SPI2-MISO
 
 The SPI bug can be tested using a test program like
-[spidev\_test.c](https://web.archive.org/web/20200208063014/http://www.raspibo.org/renzo/spidev_test.c)
+[spidev\_test.c](http://www.raspibo.org/renzo/spidev_test.c)
 
 Download and compile this test program.
 
@@ -290,8 +251,4 @@ And this is the program:
       close(fd);
       return ret;
     }
-
-
-
-
 

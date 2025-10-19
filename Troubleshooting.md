@@ -2,104 +2,15 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223183031/http://www.chip-community.org:80/index.php/Troubleshooting)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Troubleshooting
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
 There are two CHIP troubleshooting guides, this one, and [NTC's
-guide](https://web.archive.org/web/20200223183031/http://docs.getchip.com/chip.html#troubleshooting-faq).
+guide](https://chipfriends.github.io/docs/chip.html#troubleshooting-faq).
 If you can't find the answer you need in either place, post your
 quesiton to the [CHIP message
 board](https://web.archive.org/web/20200223183031/https://bbs.nextthing.co/).
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1
-    Overheating](#Overheating)
-  - [2 Abrupt
-    Shutdowns](#Abrupt_Shutdowns)
-  - [3 Video DIPs
-    blank](#Video_DIPs_blank)
-  - [4 CHIP
-    Hangs](#CHIP_Hangs)
-  - [5 Slow or
-    Unreliable Wireless](#Slow_or_Unreliable_Wireless)
-  - [6 Wireless
-    Connectivity](#Wireless_Connectivity)
-  - [7 Trouble
-    Flashing](#Trouble_Flashing)
-  - [8 Mac
-    Problems](#Mac_Problems)
-  - [9 Running
-    custom applications](#Running_custom_applications)
-      - [9.1 Error
-        'No such file or
-        directory'](#Error_.27No_such_file_or_directory.27)
-  - [10 Severely
-    Degraded Video](#Severely_Degraded_Video)
-  - [11 Calibrating
-    Touchscreen on
-    PocketChip](#Calibrating_Touchscreen_on_PocketChip)
-  - [12 PocketChip
-    Keyboard Issues](#PocketChip_Keyboard_Issues)
-  - [13 Apt-get
-    Failures](#Apt-get_Failures)
-  - [14 I2C / TWI
-    problems](#I2C_.2F_TWI_problems)
-  - [15 Have
-    Questions?](#Have_Questions.3F)
-
-
-
-  
 
 ## Overheating
 
@@ -122,8 +33,6 @@ It is a bad idea to put your CHIP in the refrigerator, or worse, the
 freezer. This is because when you take it out, there is a risk of
 condensation, which can corrode the connections and even cause damage to
 parts if power is applied while damp.
-
-  
 
 ## Abrupt Shutdowns
 
@@ -153,18 +62,15 @@ then it could be that your CHIP plus peripherals require more than 900
 mA during peak usages. In that case, CHIP's internal current limiter
 will shut CHIP down. If CHIP plus peripherals need more than 900 mA, use
 one of the [power
-designs](https://web.archive.org/web/20200223183031/http://www.chip-community.org/index.php/Power#Power_Design_3:_MicroUSB_Plus_Battery)
+designs](http://www.chip-community.org/index.php/Power#Power_Design_3:_MicroUSB_Plus_Battery)
 that provide more power than the MicroUSB can supply.
 
-See [Care and
-Feeding\#Power](/web/20200223183031/http://www.chip-community.org/index.php/Care_and_Feeding#Power "Care and Feeding")
+See [[Care and Feeding]]
 for a short-and-sweet treatment of power issues.
 
 See
-[Power](/web/20200223183031/http://www.chip-community.org/index.php/Power "Power")
+[[Power]]
 for a more-complete treatment of power issues.
-
-  
 
 ## Video DIPs blank
 
@@ -193,7 +99,7 @@ Does it fix the problem? If so, then you need a new power design. Many
 people succeed simply by using a battery in addition to their charger.
 Others use Queso, or some other method of connecting power to CHG-IN.
 See
-[Power](/web/20200223183031/http://www.chip-community.org/index.php/Power "Power")
+[[Power]]
 for different power alternatives.
 
 But if you get the same problem even with the "axp209-nolim" startup
@@ -216,8 +122,6 @@ startup script, the problem comes back. In other words, some people have
 BOTH problems (needing a better supply *and* needing a new power
 design).
 
-  
-
 ## CHIP Hangs
 
 This is about when CHIP stops operating, but the LEDs stay turned on.
@@ -231,8 +135,6 @@ quick and easy. If you still experience hangs with both LED lights still
 on, then you may need to re-flash your operating system, using the same
 tool.
 
-  
-
 ## Slow or Unreliable Wireless
 
 Several people have noticed that SSH connections to CHIP periodically
@@ -244,14 +146,12 @@ turned on. This presumably reduces power consumption, but also
 introduces slow-downs and failures.
 
 See
-[https://github.com/fordsfords/wlan\_pwr/tree/gh-pages](https://web.archive.org/web/20200223183031/https://github.com/fordsfords/wlan_pwr/tree/gh-pages)
+[https://github.com/fordsfords/wlan\_pwr/tree/gh-pages](https://github.com/fordsfords/wlan_pwr/tree/gh-pages)
 for a solution.
 
 One resolution to the "Secrets were required but not provided" when
 connecting to wifi from a command line
 [https://bbs.nextthing.co/t/resolution-to-secrets-were-required-but-not-provided-and-a-follow-up-question/5120/1](https://web.archive.org/web/20200223183031/https://bbs.nextthing.co/t/resolution-to-secrets-were-required-but-not-provided-and-a-follow-up-question/5120/1)
-
-  
 
 ## Wireless Connectivity
 
@@ -260,8 +160,6 @@ enter the IP in the address field without a netmask, it assumes a /32.
 This can interfere with connectivity. Use the netmask appropriate for
 your network (/24 for most home networks). If you forgot to set it
 earlier, you can edit the interface using nmtui to update it.
-
-  
 
 ## Trouble Flashing
 
@@ -274,16 +172,13 @@ There are 2 proven/tested methods of flashing your C.H.I.P. :
   - The GUI method, which needs Chrome or Chromium. This is the method
     most users will use and works on Windows, OsX, and Linux.
 
-
-
     ** This software was updated in early November 2016; if you have an earlier version, or you don't know what version you have, and are having trouble - try to uninstall and reinstall.  This has solved many users issues.
 
   - The Script method, which needs (as of November 2016, needs Ubuntu;
     Debian reported to work; other Linuxen/Unixen/OS: will require much
     work to adapt.)
 
-See this related wiki page: [flashing from the command
-line](/web/20200223183031/http://www.chip-community.org/index.php/Flash_from_command_line "Flash from command line")
+See this related wiki page: [[Flash from command line]]
 
 Success has been reported by many users in the forum in November 2016
 with both these methods. If you are unable to flash successfully with
@@ -300,32 +195,27 @@ suggestions, which may be useful but may actually be red herrings with
 the new tools:
 
   - Mac: cannot flash with "fastboot". See
-    [this](/web/20200223183031/http://www.chip-community.org/index.php/Ubuntu_on_Mac:_boot_repair_and_flashing_full_GUI "Ubuntu on Mac: boot repair and flashing full GUI").
+    [[Ubuntu on Mac: boot repair and flashing full GUI]].
   - Cannot flash full GUI CHIP OS. You need to use the "-f" option
     (fastboot). For example:
-
-
 
     ./chip-update-firmware.sh -d -b stable-gui -f
 
 Note that "-f" does not work on Mac machines. See
-[this](/web/20200223183031/http://www.chip-community.org/index.php/Ubuntu_on_Mac:_boot_repair_and_flashing_full_GUI "Ubuntu on Mac: boot repair and flashing full GUI").
+[[Ubuntu on Mac: boot repair and flashing full GUI]].
 
   - Even buildroot and debian flashings **hang**. You may need to run
     the [boot repair
-    tool](https://web.archive.org/web/20200223183031/http://docs.getchip.com/#chip-boot-repair-tool).
+    tool](https://chipfriends.github.io/docs/chip.html#chip-boot-repair-tool).
     Mac users see
-    [this](/web/20200223183031/http://www.chip-community.org/index.php/Ubuntu_on_Mac:_boot_repair_and_flashing_full_GUI "Ubuntu on Mac: boot repair and flashing full GUI").
+    [[Ubuntu on Mac: boot repair and flashing full GUI]].
   - **Waiting for fel ........ TIMEOUT, Linux desktop** - Might need
     boot repair. Or look at [fremder's
     post](https://web.archive.org/web/20200223183031/https://bbs.nextthing.co/t/waiting-for-fel-timeout/876/37?u=fordsfords).
 
 ## Mac Problems
 
-See [Ubuntu on Mac: boot repair and flashing full
-GUI](/web/20200223183031/http://www.chip-community.org/index.php/Ubuntu_on_Mac:_boot_repair_and_flashing_full_GUI "Ubuntu on Mac: boot repair and flashing full GUI")
-
-  
+See [[Ubuntu on Mac: boot repair and flashing full GUI]]
 
 ## Running custom applications
 
@@ -371,21 +261,18 @@ larger screen. But the image should be stable.
 
 One possible problem is the cable. If you're not using a cable from NTC,
 it might be wired wrong. See
-[http://docs.getchip.com/\#about-the-trrs-connector](https://web.archive.org/web/20200223183031/http://docs.getchip.com/#about-the-trrs-connector)
+about-the-trrs-connector](https://chipfriends.github.io/docs/chip.html#about-the-trrs-connector)
 
 Another possible problem is the video format. CHIP ships with NTSC
 format, which is correct for the U.S., Canada, and a few other
 countries. But [much of the rest of the
-world](https://web.archive.org/web/20200223183031/http://www.whatonearththemovie.com/shop/pages/NTSC_PAL.html)
+world](http://www.whatonearththemovie.com/shop/pages/NTSC_PAL.html)
 uses PAL format. See
-[http://docs.getchip.com/\#ntsc-or-pal](https://web.archive.org/web/20200223183031/http://docs.getchip.com/#ntsc-or-pal)
-
-  
+ntsc-or-pal](https://chipfriends.github.io/docs/chip.html#ntsc-or-pal)
 
 ## Calibrating Touchscreen on PocketChip
 
-See the page on how to [calibrate the
-touchscreen](/web/20200223183031/http://www.chip-community.org/index.php/Calibrate_Touchscreen "Calibrate Touchscreen").
+See the page on how to [[Calibrate Touchscreen]].
 
 ## PocketChip Keyboard Issues
 
@@ -397,8 +284,7 @@ don't type anything or type the wrong things, open the Terminal and run
     xmodmap ~/.Xmodmap
 
 If you've disabled the GUI and are running in text mode, it's a little
-more complicated. Try [Enabling the FN
-Keys](/web/20200223183031/http://www.chip-community.org/index.php/Using_the_PocketChip_in_text_mode#Enabling_the_FN_Keys "Using the PocketChip in text mode").
+more complicated. Try [[Using the PocketChip in text mode]].
 
 ## Apt-get Failures
 
@@ -446,10 +332,6 @@ don't understand something that is written, go to the **[CHIP message
 board](https://web.archive.org/web/20200223183031/https://bbs.nextthing.co/)**.
 If even that doesn't get you what you need, you can send email to NTC's
 official customer support from their **[home
-page](https://web.archive.org/web/20200223183031/http://getchip.com/)**
+page](http://getchip.com/)**
 by clicking their "Contact" link.
-
-
-
-
 

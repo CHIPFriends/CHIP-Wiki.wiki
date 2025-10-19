@@ -2,62 +2,23 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200208035118/http://www.chip-community.org:80/index.php/Add\_Wiki\_Content)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Add Wiki Content
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 *Note: this text is copy-paste from [Hey wiki folks, could I get a
 wiki 101?](https://web.archive.org/web/20200208035118/https://bbs.nextthing.co/t/hey-wiki-folks-could-i-get-a-wiki-101/3540/2)
 and reproduced here for when the forum disappears.*
 
 By
-[fordsfords](/web/20200208035118/http://www.chip-community.org/index.php/User:Fordsfords "User:Fordsfords")
+[[User:Fordsfords]]
 Apr '16
 
 No problem\! First create an account (we disabled anonymous edits). But
 know that Renzo modified the arithmetic capcha, so read this
 hand-written page all the way to the end to get the secret:
 
-[http://www.chip-community.org/index.php/Our\_high-tech\_anti-bot\_captcha](https://web.archive.org/web/20200208035118/http://www.chip-community.org/index.php/Our_high-tech_anti-bot_captcha)
+[http://www.chip-community.org/index.php/Our\_high-tech\_anti-bot\_captcha](http://www.chip-community.org/index.php/Our_high-tech_anti-bot_captcha)
 
 At that point, when you look at a page, the “edit” tab will show up.
 You’ll be surprised how obvious the markup is just by looking at any
@@ -87,7 +48,7 @@ try to figure out how to do it via the Media Wiki Help link on the left)
 One nice thing about mediawiki is the history capability. I can go in
 and change your page, and you can see exactly what I did to change it.
 For example, go to
-[http://www.chip-community.org/index.php/Care\_and\_Feeding](https://web.archive.org/web/20200208035118/http://www.chip-community.org/index.php/Care_and_Feeding)
+[http://www.chip-community.org/index.php/Care\_and\_Feeding](http://www.chip-community.org/index.php/Care_and_Feeding)
 6 and click the “history” tab. You’ll see a bunch of entries like this:
 
   - (cur | prev) 17:22, 27 March 2016‎ Fordsfords (Talk | contribs |
@@ -101,7 +62,7 @@ Click the “prev” link on the first entry and you’ll see a side-by-side
 comparison of the before and after for the page.
 
 By
-[fordsfords](/web/20200208035118/http://www.chip-community.org/index.php/User:Fordsfords "User:Fordsfords")
+[[User:Fordsfords]]
 Apr '16
 
 One final suggestion: you might want to set a “watch” on the pages you
@@ -112,8 +73,4 @@ improvement. By setting a watch on the page, you’ll be notified via
 email of changes, and be able to use the history to see the differences.
 If you think my well-meaning change makes it worse, you can change it
 back, or better yet, synthesize a new ring to rule them all.
-
-
-
-
 

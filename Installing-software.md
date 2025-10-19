@@ -2,85 +2,22 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223183142/http://www.chip-community.org:80/index.php/Installing\_software)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Using APT
-
-
-
-
-
-
-
-
-
-
 
 (Redirected from [Installing
 software](/web/20200223183142/http://www.chip-community.org/index.php?title=Installing_software&redirect=no "Installing software"))
 
-
-
-
-
-
-
-
-
-
-
 C.H.I.P. by default runs a debian-based system, and it means that it
 uses
-[APT](https://web.archive.org/web/20200223183142/https://en.wikipedia.org/wiki/Advanced_Packaging_Tool)
+[APT](https://en.wikipedia.org/wiki/Advanced_Packaging_Tool)
 package manager to install .deb files. There are several ways to install
 software - if the package already exists in the repos you can either
 install it with apt or with apt-offline, and if it does not you would
 have to find a .deb file and install it manually, normally by using
 dpkg. If you want to avoid installing the package on the command line,
 you can use Synaptic, which is a GUI helper for apt.
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Installing
-    directly from repositories using
-    APT](#Installing_directly_from_repositories_using_APT)
-  - [2 Installing
-    packages using
-    APT-Offline](#Installing_packages_using_APT-Offline)
-  - [3 Installing
-    .deb packages using
-    dpkg](#Installing_.deb_packages_using_dpkg)
-  - [4
-    GUI](#GUI)
-
-
 
 ## Installing directly from repositories using APT
 
@@ -131,9 +68,9 @@ Once you have installed apt-offline, the man page has excellent detailed
 instructions and examples.
 
 Apt-offline's home page is at \[[Ricky Sarraf's
-Github](https://web.archive.org/web/20200223183142/https://github.com/rickysarraf/apt-offline)\],
+Github](https://github.com/rickysarraf/apt-offline)\],
 and there is an excellent article about apt-offline:
-\[[Offline\_Package\_Management\_for\_APT](https://web.archive.org/web/20200223183142/https://debian-administration.org/article/Offline_Package_Management_for_APT)\].
+\[[Offline\_Package\_Management\_for\_APT](https://debian-administration.org/article/Offline_Package_Management_for_APT)\].
 
 If you are unable to use apt to install apt-offline on your C.H.I.P.
 computer, you will need to follolw the instructions in the section below
@@ -181,7 +118,7 @@ dependencies instead.
 ## GUI
 
 If you feel like this is too much typing - you can install
-[Synaptic](https://web.archive.org/web/20200223183142/https://en.wikipedia.org/wiki/Synaptic_\(software\)).
+[Synaptic](https://en.wikipedia.org/wiki/Synaptic_\(software\)).
 It is a GUI frontend for APT for people who do not like to use
 terminals.
 
@@ -200,11 +137,6 @@ update the package list on your C.H.I.P.
 sudo apt update
 
 With NTC's repositories offline, you will get error messages, but the
-other software lists will be downloaded. See [Update CHIP
-Software](/web/20200223183142/http://www.chip-community.org/index.php/Care_and_Feeding#Update_CHIP_Software "Care and Feeding")
+other software lists will be downloaded. See [[Care and Feeding]]
 for help with this.
-
-
-
-
 

@@ -10,7 +10,6 @@ improvement!
 # Booting a custom Kernel
   - [[Chip9$ U-Boot: how to test a new kernel (in a safe way)]] (without reflashing the entire C.H.I,P if something goes wrong!)
   - [[Booting a new kernel and rootfs via NFS]]
-  
 
 # How to compile a Kernel for Chip
   - [[Compile the Linux kernel for CHIP]]
@@ -29,8 +28,4 @@ improvement!
 # Loading Alpine
 
 See [this message board post](https://web.archive.org/web/20200223184421/https://bbs.nextthing.co/t/c-h-i-p-now-runs-alpine-linux/5109/6?u=fordsfords).
-
-
-
-
 

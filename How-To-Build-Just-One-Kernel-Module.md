@@ -2,44 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # How-To Build Just One Kernel Module
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 There should be no need to build a kernel from scratch when all that's
 missing are some kernel modules. This guide is intended to describe how
@@ -50,29 +13,7 @@ This guide was prepared using Ubuntu 14.04. Other distros will require
 slight modifications.
 
 Most of the steps are the same as described in
-[Compile\_the\_Linux\_kernel\_for\_CHIP](/web/20180422004641/http://www.chip-community.org/index.php/Compile_the_Linux_kernel_for_CHIP "Compile the Linux kernel for CHIP")
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Install
-    Prerequisites](#Install_Prerequisites)
-  - [2 Check out
-    kernel source](#Check_out_kernel_source)
-  - [3 Copy NTC
-    kernel config and run menuconfig to enable the module you
-    want](#Copy_NTC_kernel_config_and_run_menuconfig_to_enable_the_module_you_want)
-  - [4 Compile the
-    kernel](#Compile_the_kernel)
-  - [5 Copy and
-    load the kernel module](#Copy_and_load_the_kernel_module)
-
-
+[[Compile the Linux kernel for CHIP]]
 
 #### Install Prerequisites
 
@@ -83,12 +24,12 @@ Most of the steps are the same as described in
 
 Check out the
 
-    git clone --single-branch --branch debian/4.4.11-ntc-1 --depth 1 https://github.com/NextThingCo/CHIP-linux.git
+    git clone --single-branch --branch debian/4.4.11-ntc-1 --depth 1 https://github.com/Project-chip-crumbs/CHIP-linux.git
 
 Update: to get the exact 4.4.13-ntc-mlc kernel with its config you
 should instead:
 
-    wget https://github.com/NextThingCo/CHIP-linux/archive/debian/4.4.13-ntc-mlc.zip
+    wget https://github.com/Project-chip-crumbs/CHIP-linux/archive/debian/4.4.13-ntc-mlc.zip
     unzip 4.4.13-ntc-mlc.zip
     cd CHIP-linux-debian-4.4.13-ntc-mlc
     sed -i -- 's/EXTRAVERSION =/EXTRAVERSION=-ntc-mlc/' Makefile
@@ -149,8 +90,4 @@ Once you're sure your module works you can tell linux to load it at boot
 time:
 
     echo w1_therm >>/etc/modules
-
-
-
-
 

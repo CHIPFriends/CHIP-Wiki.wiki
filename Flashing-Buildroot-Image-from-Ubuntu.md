@@ -2,56 +2,15 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223185132/http://www.chip-community.org:80/index.php/Flashing\_Buildroot\_Image\_from\_Ubuntu)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Flashing Buildroot Image from Ubuntu
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 This has been tested on Ubuntu 14.04 64bit using the C.H.I.P pro board
 as of 24 February 2017. In my experience flashing the buildroot image
 does not work in a virtual machine. Ubuntu needs to be run not in a
 virtual machine for this guide to work.
 
-  
-  
 Install packages:
 
     sudo apt-get update
@@ -61,11 +20,11 @@ Clone git repositories:
 
     cd ~
     
-    git clone https://github.com/NextThingCo/CHIP-buildroot.git
-    git clone https://github.com/NextThingCo/CHIP-tools
+    git clone https://github.com/Project-chip-crumbs/CHIP-buildroot.git
+    git clone https://github.com/Project-chip-crumbs/CHIP-tools
     git clone https://github.com/linux-sunxi/sunxi-tools
     cd ~/sunxi-tools
-    git clone https://github.com/NextThingCo/chip-mtd-utils
+    git clone https://github.com/Project-chip-crumbs/chip-mtd-utils
 
 These are the most recent commits as of 2017-02-24.  
 CHIP-buildroot b52c25c  
@@ -87,7 +46,6 @@ Build sunxi tools:
     make
     sudo make install
 
-  
 Create symbolic links for these sunxi-tool executibles in
 /usr/local/bin:  
 sunxi-bootinfo  
@@ -150,15 +108,10 @@ When flashing use a USB2, not a USB3 port. Hold down the FEL button on
 the CHIPpro, plug in USB, and then run the chip-flash-nand-images.sh
 command. Keep the FEL button held down. This can take a few minutes.
 
-  
 If you have trouble with this guide make a post here and let us know
 your problem:  
 [https://bbs.nextthing.co/t/success-in-flashing-c-h-i-p-pro-from-ubuntu-14-04/14969](https://web.archive.org/web/20200223185132/https://bbs.nextthing.co/t/success-in-flashing-c-h-i-p-pro-from-ubuntu-14-04/14969)  
 
 If you find a solutions that is not written in this guide please edit
 the wiki to leave a note about what worked for you.
-
-
-
-
 

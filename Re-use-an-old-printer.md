@@ -2,91 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223183914/http://www.chip-community.org:80/index.php/Re-use\_an\_old\_printer)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Re-use an old printer
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Re-use an
-    old parallel printer (or new USB one) with C.H.I.P, CUPS, and an
-    adapter
-    cable](#Re-use_an_old_parallel_printer_.28or_new_USB_one.29_with_C.H.I.P.2C_CUPS.2C_and_an_adapter_cable)
-      - [1.1 What
-        You'll Need](#What_You.27ll_Need)
-          - [1.1.1
-            Materials](#Materials)
-          - [1.1.2
-            Software](#Software)
-      - [1.2 Is the
-        Printer Supported?](#Is_the_Printer_Supported.3F)
-      - [1.3
-        Preparing
-        C.H.I.P.](#Preparing_C.H.I.P.)
-      - [1.4 An
-        elinks Primer](#An_elinks_Primer)
-      - [1.5
-        Configuring
-        CUPS](#Configuring_CUPS)
-          - [1.5.1
-            Remote
-            Administration](#Remote_Administration)
-          - [1.5.2
-            Connecting From Your
-            Desktop](#Connecting_From_Your_Desktop)
-          - [1.5.3
-            Add a Printer](#Add_a_Printer)
-      - [1.6 Does
-        It Work?](#Does_It_Work.3F)
-      - [1.7 And
-        You're Done](#And_You.27re_Done)
-
-
 
 # Re-use an old parallel printer (or new USB one) with C.H.I.P, CUPS, and an adapter cable
 
@@ -112,8 +30,6 @@ configuring CUPS (Common Unix Printing System).
 Note that, the hardware part being so simple, all that is needed to
 adapt this to a USB printer is to swap in the appropriate USB-to-USB
 cable.
-
-  
 
 ## What You'll Need
 
@@ -142,14 +58,12 @@ browser that I use. During the initial setup, you can choose to allow
 remote administration. After that, if you prefer, you can access CUPS on
 C.H.I.P. with a regular browser from your desktop.
 
-  
-
 ## Is the Printer Supported?
 
 In addition to this hardware and software, you'll need to make sure that
 your printer model is supported by CUPS. Tons are supported, but not
 all. Go to
-[https://www.openprinting.org/printers](https://web.archive.org/web/20200223183914/https://www.openprinting.org/printers).
+[https://www.openprinting.org/printers](https://www.openprinting.org/printers).
 If you know your model number, you can look it up directly by choosing
 manufacturer and model from the menus. Alternately, you can enter just
 the manufacturer and browse all by that manufacturer, known by CUPS. If
@@ -179,8 +93,6 @@ Once that is finished, it's time to install CUPS and elinks:
 Plug your cable into the printer and into C.H.I.P's USB port. Turn on
 your printer.
 
-  
-
 ## An elinks Primer
 
 Since we'll be using elinks in this setup, a brief primer in how to use
@@ -196,8 +108,6 @@ If you are on a radio button or check box, and want to select it, press
 enter. If you are over a text field and want to enter text, first press
 enter. When you are done entering text, press the up- or down-arrow key
 to change fields. When you're done with elinks, type "q" to quit.
-
-  
 
 ## Configuring CUPS
 
@@ -234,7 +144,7 @@ Now you can go to your desktop, and continue from there. Unless you have
 DNS set up for your local network, you will need to copy down the IP
 address of C.H.I.P. Let's say that it's 192.168.1.10. In a browser on
 the remote computer enter the URL
-[https://192.168.1.10:631](https://web.archive.org/web/20200223183914/https://192.168.1.10:631/).
+[https://192.168.1.10:631](https://192.168.1.10:631/).
 You may get a certificate error. You can safely ignore that if you are
 sure you're connected to C.H.I.P.
 
@@ -287,8 +197,4 @@ Give it a whirl.
 If that worked, congratulations, you're done\! You should now see the
 printer you just configured from other computers on the network. Happy
 printing\!
-
-
-
-
 

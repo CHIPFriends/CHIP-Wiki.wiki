@@ -2,82 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Compile the Linux kernel for CHIP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Build the
-    CHIP-linux kernel](#Build_the_CHIP-linux_kernel)
-      - [1.1
-        Prerequisites](#Prerequisites)
-      - [1.2 Build
-        the kernel](#Build_the_kernel)
-      - [1.3 Build
-        the RTL8723BS out-of-tree
-        module](#Build_the_RTL8723BS_out-of-tree_module)
-  - [2 Move
-    everything to the CHIP](#Move_everything_to_the_CHIP)
-  - [3 Test your
-    new kernel](#Test_your_new_kernel)
-      - [3.1
-        Cleaning up after a failed
-        test](#Cleaning_up_after_a_failed_test)
-  - [4 Generate an
-    initrd](#Generate_an_initrd)
-  - [5 Make your
-    new kernel the default](#Make_your_new_kernel_the_default)
-  - [6 My config
-    file](#My_config_file)
-      - [6.1 ... if
-        you want to test my
-        kernel](#..._if_you_want_to_test_my_kernel)
-  - [7 Docker image
-    for build environment](#Docker_image_for_build_environment)
-
-
 
 ## Build the CHIP-linux kernel
 
@@ -104,7 +29,7 @@ Checkout NTC's Debian Linux kernel.
     cd /path/to/workspace
     export WORKSPACE=$(pwd)
     git clone --single-branch --branch debian/4.4.13-ntc-mlc
-    https://github.com/NextThingCo/CHIP-linux.git
+    https://github.com/Project-chip-crumbs/CHIP-linux.git
 
 Copy the kernel config file `/boot/config-4.4.13-ntc-mlc` from your CHIP
 to `.config` in the kernel source-tree.
@@ -150,7 +75,7 @@ Clone the repository.
 
     cd $WORKSPACE
     git clone --single-branch --branch debian
-    https://github.com/NextThingCo/RTL8723BS.git
+    https://github.com/Project-chip-crumbs/RTL8723BS.git
 
 Apply debian patches:
 
@@ -188,10 +113,9 @@ of unnecessary data to transfer, overfilling your CHIP:
 
 ## Test your new kernel
 
-See [this previous
-howto](/web/20200131021821/http://www.chip-community.org/index.php/Chip9$_U-Boot:_how_to_test_a_new_kernel_\(in_a_safe_way\) "Chip9$ U-Boot: how to test a new kernel (in a safe way)")
+See [[Chip9$ U-Boot: how to test a new kernel (in a safe way)]]
 by
-[Renzo](/web/20200131021821/http://www.chip-community.org/index.php/User:Renzo "User:Renzo")
+[[User:Renzo]]
 for details on how to boot your new kernel temporarily. The short
 version is as follows.
 
@@ -252,7 +176,7 @@ bootstraps will point to your new kernel and initrd.
 This is a config file providing about 1300 modules. Among the others
 support for NAT for IPV4, all USB-gadget submodules, USB dongles for
 networking and multimedia.
-[config-4.3.0rd235+](https://web.archive.org/web/20200131021821/http://www.raspibo.org/renzo/config-4.3.3rd235+)
+[config-4.3.0rd235+](http://www.raspibo.org/renzo/config-4.3.3rd235+)
 
 ### ... if you want to test my kernel
 
@@ -286,16 +210,12 @@ a custom kernel.
 
 the github project is here:
 
-[https://github.com/yorele/chip-linux-cc](https://web.archive.org/web/20200131021821/https://github.com/yorele/chip-linux-cc)
+[https://github.com/yorele/chip-linux-cc](https://github.com/yorele/chip-linux-cc)
 
 and the images are on DockerHub:
 
-[https://hub.docker.com/r/eleroy/chip-linux-cc/](https://web.archive.org/web/20200131021821/https://hub.docker.com/r/eleroy/chip-linux-cc/)
+[https://hub.docker.com/r/eleroy/chip-linux-cc/](https://hub.docker.com/r/eleroy/chip-linux-cc/)
 
 If you made changes to the code, you should mount the source in place of
 the CHIP-linux repo to build your own kernel.
-
-
-
-
 

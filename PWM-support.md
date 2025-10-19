@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200131022119/http://www.chip-community.org:80/index.php/PWM\_support)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # PWM support
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 For PWM, you need to load the Device Tree Overlay manually as follows:
 
@@ -56,7 +17,7 @@ unexporting, etc.):
     sudo rmdir /sys/kernel/config/device-tree/overlays/chip-pwm
 
 However, if you are using the
-[rd235a](/web/20200131022119/http://www.chip-community.org/index.php/A_new_kernel_and_device_tree:_rd235a "A new kernel and device tree: rd235a")
+[[A new kernel and device tree: rd235a]]
 kernel, you do not need the above steps as PWM is already enabled.
 
 Regardless of the method you have opted to use, PWM0 can be activated in
@@ -114,8 +75,4 @@ At the end disable pwm0 in this way:
 and unexport it:
 
     sudo echo 0 > /sys/class/pwm/pwmchip0/unexport
-
-
-
-
 

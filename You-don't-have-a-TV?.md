@@ -2,83 +2,18 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20180603233159/http://www.chip-community.org/index.php/You\_don%27t\_have\_a\_TV%3F)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # You don't have a TV?
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
 To set up a new CHIP without a display available, you'll need to:
 
 1.  Connect to it using serial communication over the micro USB port
     from another computer
 2.  Configure WiFi settings so it can connect to your LAN
 3.  (Optionally) Install a
-    [VNC](/web/20180603233159/http://www.chip-community.org/index.php/VNC "VNC")
+    [[VNC]]
     server so you can log into the GUI from another computer
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Connecting
-    to CHIP by USB](#Connecting_to_CHIP_by_USB)
-      - [1.1
-        Linux](#Linux)
-      - [1.2
-        Windows](#Windows)
-      - [1.3 Other
-        OSs](#Other_OSs)
-  - [2 Connecting
-    To WiFi From The Command
-    Line](#Connecting_To_WiFi_From_The_Command_Line)
-  - [3 Configuring
-    a Remote Desktop
-    (VNC)](#Configuring_a_Remote_Desktop_.28VNC.29)
-
-
 
 ## Connecting to CHIP by USB
 
@@ -86,8 +21,7 @@ If you plug your CHIP into another computer (a "host") via a cable
 connected to the C.H.I.P.'s microUSB port, it will appear to the host as
 a serial communications device (specifically, a USB-connected modem).
 Then you can use a terminal emulator on the host to log into a shell on
-CHIP. The [Turn it on\#Simple
-shell](/web/20180603233159/http://www.chip-community.org/index.php/Turn_it_on#Simple_shell "Turn it on")
+CHIP. The [[Turn it on]]
 page has complete instructions.
 
 The CHIP OS's default user account is `chip`, with password `chip`. This
@@ -115,15 +49,11 @@ host to connect to it. So:
     putty) installed on the host. If not, install one.
       - on Ubuntu or Debian:
 
-
-
 ``` 
     apt-get install minicom
 ```
 
   - With C.H.I.P disconnected,
-
-
 
 ``` 
    ls /dev/ttyACM*
@@ -138,8 +68,6 @@ before you plug the C.H.I.P in. You probably have none at all.
     grasshopper\!)
   - Issue the ls command again. It should now have one additional entry,
     (probably the last one, and likely the only one as /dev/ttyACM0)
-
-
 
 ``` 
    ls /dev/ttyACM*
@@ -163,12 +91,8 @@ instructions](https://web.archive.org/web/20180603233159/https://bbs.nextthing.c
 are available on the forum; hopefully someone can clean them up and put
 them here.
 
-
-
 [![CHIP USBserial in Windows10 device
 manager.PNG](/web/20180603233159im_/http://www.chip-community.org/images/thumb/b/b7/CHIP_USBserial_in_Windows10_device_manager.PNG/203px-CHIP_USBserial_in_Windows10_device_manager.PNG)](/web/20180603233159/http://www.chip-community.org/index.php/File:CHIP_USBserial_in_Windows10_device_manager.PNG)
-
-
 
 This is how it looks in device manager if your CHIP is connected to a
 Windows 10 PC via USB serial connection (CHIP's micro USB to PC USB A).
@@ -188,12 +112,10 @@ you can configure WiFi so CHIP can connect to your wireless network. Run
 the following commands on CHIP, via the terminal connection you
 established above, not on the host PC. (**Note**: An alternative WiFi
 set-up procedure is outlined on [Next Thing Co.'s
-website](https://web.archive.org/web/20180603233159/http://docs.getchip.com/chip.html#wifi-connection).)
+website](https://chipfriends.github.io/docs/chip.html#wifi-connection).)
 
   - Edit `/etc/network/interfaces`, using nano or vi
   - Add lines:
-
-
 
 ``` 
     auto wlan0
@@ -230,11 +152,6 @@ Once SSH is working, you can disconnect CHIP from USB.
 
 ## Configuring a Remote Desktop (VNC)
 
-If you want to use CHIP's GUI, follow the [VNC setup
-instructions](/web/20180603233159/http://www.chip-community.org/index.php/VNC "VNC")
+If you want to use CHIP's GUI, follow the [[VNC]]
 so you can log into it from another computer.
-
-
-
-
 

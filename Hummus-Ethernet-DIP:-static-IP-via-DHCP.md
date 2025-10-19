@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200131022113/http://www.chip-community.org:80/index.php/Hummus\_Ethernet\_DIP:\_static\_IP\_via\_DHCP)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Hummus Ethernet DIP: static IP via DHCP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Update 14 October 2016: This post is now obsolete as JKW has added this
 and some other code to his Hummus code. Thanks, JKW\!
@@ -55,30 +16,6 @@ This post is now archival.
 
 For the details, see
 [https://bbs.nextthing.co/t/how-do-you-run-a-script-as-root/10232/24](https://web.archive.org/web/20200131022113/https://bbs.nextthing.co/t/how-do-you-run-a-script-as-root/10232/24)
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Hummus DIP:
-    How to obtain a static IP via
-    dhcp](#Hummus_DIP:_How_to_obtain_a_static_IP_via_dhcp)
-      - [1.1
-        Situation](#Situation)
-      - [1.2
-        Solution](#Solution)
-      - [1.3
-        Automating the
-        process](#Automating_the_process)
-      - [1.4
-        Choosing a MAC
-        address](#Choosing_a_MAC_address)
-
-
 
 # Hummus DIP: How to obtain a static IP via dhcp
 
@@ -172,8 +109,4 @@ This will yield output such as
 ```
 
 Take the value shown for "link/ether" and use that in your load.sh file.
-
-
-
-
 

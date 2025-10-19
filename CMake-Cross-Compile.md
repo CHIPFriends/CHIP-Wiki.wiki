@@ -2,80 +2,18 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223184254/http://www.chip-community.org:80/index.php/CMake\_Cross\_Compile)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # CMake Cross Compile
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Contents
-
-
-
-  - [1
-    Goals](#Goals)
-  - [2 Prepare your
-    environment](#Prepare_your_environment)
-      - [2.1
-        Pre-Requisites](#Pre-Requisites)
-      - [2.2 Setup
-        BUILDROOT](#Setup_BUILDROOT)
-      - [2.3 Setup
-        CMake](#Setup_CMake)
-  - [3 Cross
-    compile your project](#Cross_compile_your_project)
-
-
 
 # Goals
 
   - Cross Compile your C/C++ project for C.H.I.P. platform.
   - Using
-    [CMake](https://web.archive.org/web/20200223184254/https://cmake.org/)
+    [CMake](https://cmake.org/)
     tool.
   - Without rely on the [C.H.I.P. SDK virtual
-    machine](https://web.archive.org/web/20200223184254/http://docs.getchip.com/chip.html#installing-c-h-i-p-sdk).
+    machine](https://chipfriends.github.io/docs/chip.html#installing-c-h-i-p-sdk).
 
 # Prepare your environment
 
@@ -87,28 +25,22 @@
 ## Setup BUILDROOT
 
   - [Install
-    BUILDROOT](https://web.archive.org/web/20200223184254/http://docs.getchip.com/chip.html#flash-chip-firmware)
+    BUILDROOT](https://chipfriends.github.io/docs/chip.html#flash-chip-firmware)
     as described here:
 
-
-
 ``` 
-  git clone https://github.com/NextThingCo/CHIP-buildroot
+  git clone https://github.com/Project-chip-crumbs/CHIP-buildroot
   cd ~/CHIP-buildroot
   make chip_defconfig
 ```
 
   - Customize BUILDROOT (be sure to include the TOOLCHAIN):
 
-
-
 ``` 
   make nconfig
 ```
 
   - Build BUILDROOT by:
-
-
 
 ``` 
   make
@@ -118,8 +50,6 @@
 
   - Create a file named **chip\_toolchain.cmake** with the following
     content:
-
-
 
 ``` 
   # C.H.I.P. / ARM
@@ -174,8 +104,4 @@ Before run CMake, add to its command line the parameter:
 ```
 
 That's all, I hope\! :)
-
-
-
-
 

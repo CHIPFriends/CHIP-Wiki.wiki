@@ -33,7 +33,7 @@ Turn off your C.H.I.P.
 ## You need (UART1) console access\!
 
 I am using a [USB/Serial converter by
-AdaFruit](https://web.archive.org/web/20200223185024/http://www.adafruit.com/product/954).
+AdaFruit](http://www.adafruit.com/product/954).
 The USB/Serial converter must be connected to U14 in this way:
 
   - Ground (black on my Adafruit converter) pin 1
@@ -79,8 +79,7 @@ Here is what it should appear on your console:
     CPU: 1008000000Hz, AXI/AHB/APB: 3/2/2
     Card did not respond to voltage select!
     Nand initialised
-    
-    
+
     U-Boot 2015.07 (Oct 21 2015 - 20:45:11 +0000) Allwinner Technology
     
     CPU:   Allwinner A13 (SUN5I)
@@ -146,8 +145,6 @@ In the standard ChipOS release there is a zImage.bak file which is
 already a copy of zImage... this can be used as a last resort choice to
 return to a safe kernel image to boot.
 
-  
-
 ## boot in single user mode
 
 If you have broke something on CHIP and you need to repair it you could
@@ -194,8 +191,4 @@ command line. Then boot chip in single user mode and the root file
 system mounted read-only with
 
     => boot
-
-
-
-
 

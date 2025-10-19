@@ -42,7 +42,3 @@ GUI and command line. Examples are IRCII, irssi, weechat and xchat.
 There's a facebook group at [CHIP Single Board
 Computer](https://www.facebook.com/groups/254786828669863/)
 
-
-
-
-

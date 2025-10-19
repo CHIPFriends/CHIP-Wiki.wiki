@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20201112031344/http://www.chip-community.org/index.php/Flash\_from\_command\_line)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Flash from command line
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 This page describes two distinct options for flashing from the command
 line. The first is interactive and similar to the web flasher but
@@ -53,51 +14,7 @@ any server and can thus be used after Nextthing's demise as long as you
 have a saved copy of the image files.
 
 [related forum
-post](https://web.archive.org/web/20201112031344/http://web.archive.org/web/20180918213952/https://bbs.nextthing.co/t/where-and-how-to-get-the-flash-files-low-level-not-web-flasher/11439)
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Thore Krugs
-    Flasher Script](#Thore_Krugs_Flasher_Script)
-  - [2 Native MacOS
-    Flasher](#Native_MacOS_Flasher)
-  - [3 Flashing
-    your C.H.I.P. without the web
-    flasher](#Flashing_your_C.H.I.P._without_the_web_flasher)
-      - [3.1
-        FAQs](#FAQs)
-      - [3.2
-        Notes](#Notes)
-  - [4 Flashing
-    CHIP offline](#Flashing_CHIP_offline)
-      - [4.1
-        Notes](#Notes_2)
-      - [4.2 SPL,
-        sunxi, U-Boot](#SPL.2C_sunxi.2C_U-Boot)
-      - [4.3 CHIP
-        operating system for Hynix
-        NAND](#CHIP_operating_system_for_Hynix_NAND)
-      - [4.4 CHIP
-        operating system for Toshiba
-        NAND](#CHIP_operating_system_for_Toshiba_NAND)
-      - [4.5
-        Instructions](#Instructions)
-      - [4.6 Script
-        fix-up](#Script_fix-up)
-      - [4.7 Sample
-        transcript](#Sample_transcript)
-      - [4.8 CHIP
-        Flasher Pi](#CHIP_Flasher_Pi)
-
-
+post](http://web.archive.org/web/20180918213952/https://bbs.nextthing.co/t/where-and-how-to-get-the-flash-files-low-level-not-web-flasher/11439)
 
 ## Thore Krugs Flasher Script
 
@@ -106,9 +23,9 @@ Script wich works as a Wrapper for the Chip-Tools. The Script install
 all dependencies and setup the Flashing Envroiment. Also it let the User
 choose from the different flavours via a menu in the shell. the Script
 is available on
-[Github](https://web.archive.org/web/20201112031344/https://github.com/Thore-Krug/Flash-CHIP).
+[Github](https://github.com/Thore-Krug/Flash-CHIP).
 A video on how to use can be watched on
-[Youtube](https://web.archive.org/web/20201112031344/https://www.youtube.com/watch?v=-rjcQATHP1Y).
+[Youtube](https://www.youtube.com/watch?v=-rjcQATHP1Y).
 
 The Flashing Process comes down to
 
@@ -143,8 +60,6 @@ Thore Krugs made a Flasher which runs natively on MacOS
 
 \== Instructions ==
 
-  
-
 ``` 
    Remove the C.H.I.P from its case (in case you have a Pocket C.H.I.P).
    Connect the FEL and a GROUND pin of the C.H.I.P (for example, with a paperclip).
@@ -171,8 +86,6 @@ Troubleshooting
    Open an Issue on this Git Repo.
 ```
 
-  
-
 ## Flashing your C.H.I.P. without the web flasher
 
 If you need more diagnostic information, or the web flasher simply
@@ -196,12 +109,12 @@ clone the NextThingCo Chip-SDK.
 ``` 
  mkdir ~/workdir
  cd ~/workdir
- git clone https://github.com/NextThingCo/CHIP-SDK
+ git clone https://github.com/Project-chip-crumbs/CHIP-SDK
 ```
 
 **Step 4:** Since Dec 13, 2016 this step should be obsolete (as the
 [4.4multi branch got merged into
-master](https://web.archive.org/web/20201112031344/https://github.com/NextThingCo/CHIP-SDK/commit/d91e943212595c443f1c390e0f2aa5f32984aa0c))
+master](https://github.com/Project-chip-crumbs/CHIP-SDK/commit/d91e943212595c443f1c390e0f2aa5f32984aa0c))
 
 change to the CHIP-SDK directory, and switch to the "4.4multi" branch.
 *This is the branch that has the November 2016 fixes, including Toshiba
@@ -255,7 +168,7 @@ you prefer, doens't matter.
 **Step 8:** enter the CHIP-tools directory, ~~be sure we're on the
 4.4multi version~~ \[Since Dec 13, 2016 the striked out part of this
 step should be obsolete (as the [4.4multi branch got merged into
-chip/stable](https://web.archive.org/web/20201112031344/https://github.com/NextThingCo/CHIP-tools/commit/902ae95a8a4352dfafbc84210d6c25e32d4f2265))\],
+chip/stable](https://github.com/Project-chip-crumbs/CHIP-tools/commit/902ae95a8a4352dfafbc84210d6c25e32d4f2265))\],
 and run the chip-update-firmware program with -h to get help.
 
 ``` 
@@ -279,7 +192,6 @@ and run the chip-update-firmware program with -h to get help.
      -F  --  Format(optional)   [eg. -F Toshiba_4G_MLC]
 ```
 
-  
 **Step 9:** Choose which version you want to install.
 
     -p is for pocketchip.
@@ -296,7 +208,6 @@ options.*
 on the docs.getchip.com/chip.html documentation page - and here:
 ![uboot\_fel\_jumper.jpg](https://web.archive.org/web/20201112031344im_/http://docs.getchip.com/images/uboot_fel_jumper.jpg)
 
-  
 *OPTIONAL:* run tmux to capture the output / screen to capture the
 output / capture the output your favorite way. If you don't know any
 other way to do it, you can use the "tee" program to make a copy. This
@@ -371,7 +282,7 @@ Note: [from this forum post by
 GTP](https://web.archive.org/web/20201112031344/https://bbs.nextthing.co/t/chip-flasher-pi/21096/5)
 The vagrant method works, but you have to manually change a value in the
 vagrant file. It’s explained in this [GitHub
-issue](https://web.archive.org/web/20201112031344/https://github.com/NextThingCo/CHIP-tools/issues/19).
+issue](https://github.com/Project-chip-crumbs/CHIP-tools/issues/19).
 
 **Question 5**: Where are the images saved? All the data is within the
 .dl folder. - For example, my buildroot cached files are in
@@ -386,19 +297,19 @@ anything out.
 sudo apt-get update
 
 Ign
-[http://ftp.us.debian.org](https://web.archive.org/web/20201112031344/http://ftp.us.debian.org/)
+[http://ftp.us.debian.org](http://ftp.us.debian.org/)
 jessie InRelease
 
 Get:1
-[http://opensource.nextthing.co](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/)
+[http://opensource.nextthing.co](http://opensource.nextthing.co/)
 jessie InRelease \[5976 B\]
 
 Get:2
-[http://security.debian.org](https://web.archive.org/web/20201112031344/http://security.debian.org/)
+[http://security.debian.org](http://security.debian.org/)
 jessie/updates InRelease \[44.9 kB\]
 
 Get:3
-[http://http.debian.net](https://web.archive.org/web/20201112031344/http://http.debian.net/)
+[http://http.debian.net](http://http.debian.net/)
 jessie-backports InRelease \[166 kB\]
 
 100% \[1 InRelease gpgv 5976 B\] \[Waiting for headers\]
@@ -408,11 +319,11 @@ Splitting up /var/lib/apt/lists/partial
 /opensource.nextthing.co\_chip\_debian\_repo\_dists\_jessie\_InRelease
 intoIgn
 
-[http://opensource.nextthing.co](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/)
+[http://opensource.nextthing.co](http://opensource.nextthing.co/)
 jessie InRelease
 
 E: GPG error:
-[http://opensource.nextthing.co](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/)
+[http://opensource.nextthing.co](http://opensource.nextthing.co/)
 jessie InRelease:
 
 Clearsigned file isn't valid, got 'NODATA' (does the network require
@@ -425,7 +336,7 @@ Put a \# to comment out the last line, or just delete it:
 sudo nano /etc/apt/sources.list
 
 1.  deb
-    [http://opensource.nextthing.co/chip/debian/repo](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/debian/repo)
+    [http://opensource.nextthing.co/chip/debian/repo](http://opensource.nextthing.co/chip/debian/repo)
     jessie main
 
 ### Notes
@@ -443,7 +354,7 @@ sudo nano /etc/apt/sources.list
 #### Notes
 
   - This section is largely copied from forum user
-    [yoursunny](https://web.archive.org/web/20201112031344/https://yoursunny.com/t/2018/CHIP-flash-offline/)
+    [yoursunny](https://yoursunny.com/t/2018/CHIP-flash-offline/)
   - You may need to install a LiPo battery on the CHIP if you're using a
     Raspberry Pi 3's USB port because it cannot supply enough current
     for CHIP to operate smoothly.
@@ -460,32 +371,32 @@ version of the *server* flavor the following files are needed:
 
 #### SPL, sunxi, U-Boot
 
-[http://opensource.nextthing.co/chip/images/stable/server/149/spl-40000-1000-100.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/spl-40000-1000-100.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-500.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-500.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-680.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-680.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/sunxi-spl.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/sunxi-spl.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/u-boot-dtb.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/u-boot-dtb.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/uboot-40000.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/uboot-40000.bin)
-[http://opensource.nextthing.co/chip/images/stable/server/149/uboot-400000.bin](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/uboot-400000.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/spl-40000-1000-100.bin](http://opensource.nextthing.co/chip/images/stable/server/149/spl-40000-1000-100.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-500.bin](http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-500.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-680.bin](http://opensource.nextthing.co/chip/images/stable/server/149/spl-400000-4000-680.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/sunxi-spl.bin](http://opensource.nextthing.co/chip/images/stable/server/149/sunxi-spl.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/u-boot-dtb.bin](http://opensource.nextthing.co/chip/images/stable/server/149/u-boot-dtb.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/uboot-40000.bin](http://opensource.nextthing.co/chip/images/stable/server/149/uboot-40000.bin)
+[http://opensource.nextthing.co/chip/images/stable/server/149/uboot-400000.bin](http://opensource.nextthing.co/chip/images/stable/server/149/uboot-400000.bin)
 
 #### CHIP operating system for Hynix NAND
 
-[http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-680.ubi.sparse](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-680.ubi.sparse)
+[http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-680.ubi.sparse](http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-680.ubi.sparse)
 
 #### CHIP operating system for Toshiba NAND
 
-[http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-500.ubi.sparse](https://web.archive.org/web/20201112031344/http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-500.ubi.sparse)
+[http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-500.ubi.sparse](http://opensource.nextthing.co/chip/images/stable/server/149/chip-400000-4000-500.ubi.sparse)
 
 The instructions below assume that these files are downloaded into a
 *server-b149 directory*. If the Nextthing server is no longer available,
 these can also be downloaded from yoursunny's bintray repo
-[https://dl.bintray.com/yoursunny/CHIP/](https://web.archive.org/web/20201112031344/https://dl.bintray.com/yoursunny/CHIP/).
+[https://dl.bintray.com/yoursunny/CHIP/](https://dl.bintray.com/yoursunny/CHIP/).
 
 ### Instructions
 
   - Download all needed files into a `stable-server-b149` directory (or
     otherwise appropriately named).
-  - `git clone https://github.com/NextThingCo/CHIP-tools` into another
+  - `git clone https://github.com/Project-chip-crumbs/CHIP-tools` into another
     directory.
   - Install some standard tools: on ubuntu `sudo apt install
     android-tools-fastboot sunxi-tools u-boot-tools` and on Arch install
@@ -590,11 +501,9 @@ to locate an older version of fastboot if it doesn't, sigh.
     resuming boot...
     OKAY [  0.000s]
     finished. total time: 0.000s
-    
-    
+
     FLASH VERIFICATION COMPLETE.
-    
-    
+
        #  #  #
       #########
     ###       ###
@@ -604,8 +513,7 @@ to locate an older version of fastboot if it doesn't, sigh.
     ###       ###
       ########
        #  #  #
-    
-    
+
     CHIP is ready to roll!
 
 ### CHIP Flasher Pi
@@ -613,11 +521,11 @@ to locate an older version of fastboot if it doesn't, sigh.
 Instructions for use:
 
 1.  Download one of the versions of the card image.
-    [chip\_flasher.img.xz 2.5GB](https://web.archive.org/web/20201112031344/https://drive.google.com/open?id=1r_naEv4eJSuBlDqWX9TOJeyBzVuxwK6U)
+    [chip\_flasher.img.xz 2.5GB](https://drive.google.com/open?id=1r_naEv4eJSuBlDqWX9TOJeyBzVuxwK6U)
     or
-    [chip\_flasher.zip 3.3GB](https://web.archive.org/web/20201112031344/https://drive.google.com/open?id=1Xpmx1ZuS4RVFN_M0mqjIEVcAdb352d1W)
+    [chip\_flasher.zip 3.3GB](https://drive.google.com/open?id=1Xpmx1ZuS4RVFN_M0mqjIEVcAdb352d1W)
 2.  Put the image on a µSD card at least 8G in size. I find
-    [Etcher](https://web.archive.org/web/20201112031344/https://etcher.io/)
+    [Etcher](https://etcher.io/)
     easiest because it recognizes the compressed archive and
     automatically decompresses it and also validates that the writing
     was correct
@@ -647,16 +555,12 @@ time you need to flash a CHIP.
     instructions above a little
       - After Step 2, follow section 3 in the [instructions from the
         Raspberry Pi Foundation to enable
-        SSH](https://web.archive.org/web/20201112031344/https://www.raspberrypi.org/documentation/remote-access/ssh/README.md).
+        SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md).
         If you are using Wi-Fi for the network connection follow these
         [instructions from the Raspberry Pi
-        Foundation](https://web.archive.org/web/20201112031344/https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
+        Foundation](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
       - Skip Step 4
       - When powering up the Pi in Step 6 wait for the activity LED to
         stop flickering (it takes a while because of the automatic
         re-sizing), then connect via SSH
-
-
-
-
 

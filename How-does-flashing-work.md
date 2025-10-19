@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223185239/http://www.chip-community.org:80/index.php/How\_does\_flashing\_work)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # How does flashing work
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 *Note: this text is copy-paste from
 [\[1\]](https://web.archive.org/web/20200223185239/https://bbs.nextthing.co/t/chip-flashing-the-rest-of-the-story/6066/16)
@@ -53,7 +14,7 @@ I’ve spent some time looking into the flashing process. If you’re still
 interested in these questions:
 
   - From snooping on the Chrome extension, I’ve found this:
-    [http://flash.getchip.com/flashImages](https://web.archive.org/web/20200223185239/http://flash.getchip.com/flashImages)
+    [http://flash.getchip.com/flashImages](http://flash.getchip.com/flashImages)
     110
   - The CHIP-tools repo looks in a completely different place, for
     differently-packaged files.
@@ -145,8 +106,4 @@ fastboot 0 u-boot operation return. And then, like, either there’s an
 infinite loop at the end of uboot.scr or it just ends, and u-boot runs
 the bootcmd and the C.H.I.P. loads up the newly written kernel and
 starts booting normally.
-
-
-
-
 

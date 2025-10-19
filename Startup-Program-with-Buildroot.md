@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200131022528/http://www.chip-community.org:80/index.php/Startup\_Program\_with\_Buildroot)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Startup Program with Buildroot
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 This is a guide to create a startup program on the buildroot image using
 init.d as of 17 February 2017:
@@ -55,15 +16,12 @@ init.d as of 17 February 2017:
     build.
   - Flash the new image. Your program should start running by itself.
 
-  
 This guide requires CHIP-buildroot, CHIP-tools, and sunxi-tools to be
-installed. Refer to [Flashing Buildroot Image from
-Ubuntu](/web/20200131022528/http://www.chip-community.org/index.php/Flashing_Buildroot_Image_from_Ubuntu "Flashing Buildroot Image from Ubuntu")
+installed. Refer to [[Flashing Buildroot Image from Ubuntu]]
 for setup.  
 If you have trouble with this guide, make a post in the forum here:
 [https://bbs.nextthing.co/t/guide-on-making-startup-program-with-buildroot/15068](https://web.archive.org/web/20200131022528/https://bbs.nextthing.co/t/guide-on-making-startup-program-with-buildroot/15068)
 
-  
 Make a source folder somewhere on your system. In this source folder
 create an init script named something like helloworld-init. It should
 look like this:
@@ -210,8 +168,4 @@ Now call:
 
 Hold down the FEL button on the chippro, plug it into USB, and then run
 the chip-flash-nand-images.sh command. Flashing can take a few minutes.
-
-
-
-
 

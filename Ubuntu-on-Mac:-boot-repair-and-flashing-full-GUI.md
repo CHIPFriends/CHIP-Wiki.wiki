@@ -125,8 +125,6 @@ menuentry "Try Ubuntu without installing" {
 - Shut down your Mac (power off).
 **You now have a bootable memory stick!** We're about half done.  :-)
 
-
-
 # Ubuntu Steps
 - With the stick in the USB, turn on the Mac and immediately press and hold the "option" key. Keep it held down until the boot device selection screen comes up. There should be 3 devices shown.
 - On my system, the USB device shows up once with the name "EFI Boot". Use the right/left arrows to select it and hit return. This runs the first stage of Ubuntu boot.
@@ -155,13 +153,13 @@ The update will return several errors, but they don't seem to matter for our pur
 sudo apt-get install gcc-multilib screen
 sudo apt-get install u-boot-tools android-tools-fastboot git build-essential
 sudo apt-get install curl android-tools-fsutils libusb-1.0-0-dev
-git clone http://github.com/NextThingCo/sunxi-tools
+git clone https://github.com/Project-chip-crumbs/sunxi-tools
 cd sunxi-tools
 make
 sudo rm -f /usr/local/bin/fel
 sudo ln -s $PWD/fel /usr/local/bin/fel
 cd ..
-git clone http://github.com/NextThingCo/CHIP-tools
+git clone https://github.com/Project-chip-crumbs/CHIP-tools
 wget http://opensource.nextthing.co/chip-boot-repair.deb
 ```
 - install the boot repair program.
@@ -200,8 +198,6 @@ sudo ./chip-update-firmware.sh -d -b stable-gui -f
 # GUI Test
 - Connect a TV to CHIP's composite video. Connect a powered hub to CHIP's USB. Connect a keyboard and mouse to the powered hub. Connect power to CHIP's micro USB.
 Bootup message should scroll on TV. Finally, the CHIP GUI should appear. [Connect to WIFI](https://chipfriends.github.io/docs/chip.html#connect-to-wifi). Browse to [https://bbs.nextthing.co](https://web.archive.org/web/20200217082634/https://bbs.nextthing.co/) and tell everybody in all upper-case, "IT'S ALIVE!!!". Laugh maniacally at the awesome power your $9 bought.
-
-
 
 # Next Steps
 You should look at [[Care and Feeding]].

@@ -2,7 +2,6 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223182419/http://www.chip-community.org:80/index.php/Automate\_CHIP\_configuration)
 
 There are times when it is convenient to set up a CHIP in an automatic,
@@ -29,7 +28,7 @@ Options include:
   - Ssh over a wired ethernet connection
 
 See the [section in the CHIP documentation on Headless
-CHIP](https://web.archive.org/web/20200223182419/http://docs.getchip.com/chip.html#headless-chip).
+CHIP](https://chipfriends.github.io/docs/chip.html#headless-chip).
 
 ## How to get the script to the CHIP?
 
@@ -64,8 +63,4 @@ There has been some discussion about the possibility of running a
 configuration script as part of the flashing process:
 
   - [https://bbs.nextthing.co/t/feature-request-inject-init-script-when-flashing/8928](https://web.archive.org/web/20200223182419/https://bbs.nextthing.co/t/feature-request-inject-init-script-when-flashing/8928)
-
-
-
-
 

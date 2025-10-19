@@ -2,48 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223184409/http://www.chip-community.org:80/index.php/Add\_a\_enc28j60\_Ethernet\_interface)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Add a enc28j60 Ethernet interface
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 enc28j60 is a quite cheap integrated 10Mbps Ethernet controller.
 
@@ -51,7 +12,7 @@ There are many modules available: on a small PCB there are commonly the
 enc28j60, a RJ45 connector (with the transformers inside), and some
 other components (including a quartz oscillator). In this test I have
 used this:
-[\[1\]](https://web.archive.org/web/20200223184409/https://www.olimex.com/Products/Modules/Ethernet/MOD-ENC28J60/)
+[\[1\]](https://www.olimex.com/Products/Modules/Ethernet/MOD-ENC28J60/)
 
 Many others can be found looking for "enc28j60" on e-bay or amazon.
 
@@ -60,8 +21,7 @@ First of all, the standard kernel currently provided with chip (april
 patched to work with enc28j60.
 
 A kernel compatible with enc28j60 can be downloaded following the
-instructions of the page: [A new kernel and device tree:
-rd235b](/web/20200223184409/http://www.chip-community.org/index.php/A_new_kernel_and_device_tree:_rd235b "A new kernel and device tree: rd235b").
+instructions of the page: [[A new kernel and device tree: rd235b]].
 (load the device tree named: sun5i-r8-chip.rd235b.enc28j60.dtb)
 
 ### How to connect the module
@@ -130,8 +90,4 @@ CHIP server -\> Laptop client
     [  3]  0.0-10.5 sec  7.62 MBytes  6.11 Mbits/sec
     [  3]  0.0-10.9 sec  9.38 MBytes  7.21 Mbits/sec
     [  3]  0.0-10.1 sec  8.50 MBytes  7.07 Mbits/sec
-
-
-
-
 

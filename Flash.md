@@ -2,7 +2,6 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20201111222148/http://www.chip-community.org/index.php/Flash)
 
 CHIP uses flash memory as a solid-state disc replacement. It is based on
@@ -21,7 +20,7 @@ writes to it.
 ## Create ramdisk for application logging
 
 Thanks to [MEitelwein's
-project](https://web.archive.org/web/20201111222148/https://github.com/MEitelwein/S0-Logger)
+project](https://github.com/MEitelwein/S0-Logger)
 for this idea.
 
 Many applications you might run on CHIP generate logs of their activity.
@@ -77,8 +76,6 @@ So keep the files small by periodically cleaning them up. (e.g. with
 apache, see [this
 post](https://web.archive.org/web/20201111222148/https://bbs.nextthing.co/t/minimizing-writes-to-nand-including-action-17/9288/2?u=fordsfords).)
 
-  
-
 ## Minimize syslog chattiness
 
 ### rsyslogd-2007: action 'action 17' suspended
@@ -90,7 +87,7 @@ sometime start filling up with once-per-minute messages of the form
     chip rsyslogd-2007: action 'action 17' suspended, next retry is ... [try http://www.rsyslog.com/e/2007 ]
 
 I followed [these
-instructions](https://web.archive.org/web/20201111222148/https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=122601):
+instructions](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=122601):
 
     sudo vi /etc/rsyslog.conf   # or any other editor, like nano.
 
@@ -114,8 +111,6 @@ Write the file, exit the editor, and enter:
 
 I haven't seen the message since.
 
-  
-
 ### Login/logout
 
 By default, Linux writes a number of log messages to /var/log/daemon.log
@@ -127,7 +122,7 @@ of the messages:
 (timestamp omitted) There are other messages associated with it.
 
 According to
-[this](https://web.archive.org/web/20201111222148/https://wiki.archlinux.org/index.php/Systemd/User#Automatic_start-up_of_systemd_user_instances),
+[this](https://wiki.archlinux.org/index.php/Systemd/User#Automatic_start-up_of_systemd_user_instances),
 you can disable these message by entering:
 
     sudo loginctl enable-linger chip
@@ -137,15 +132,13 @@ by the way, the command appears to be "sticky". I.e. it is remembered
 after a reboot. So there is no need to re-execute the command with each
 reboot.
 
-  
-
 ### Read-Only Root Filesystem
 
 Steps below (tested on headless 4.4 chip with Debian Jessie) will
 reconfigure root filesystem to be read-only @ boot. Inspired by
 Raspberry pi tutorials:
-[https://hallard.me/raspberry-pi-read-only/](https://web.archive.org/web/20201111222148/https://hallard.me/raspberry-pi-read-only/)
-[http://petr.io/en/blog/2015/11/09/read-only-raspberry-pi-with-jessie/](https://web.archive.org/web/20201111222148/http://petr.io/en/blog/2015/11/09/read-only-raspberry-pi-with-jessie/)
+[https://hallard.me/raspberry-pi-read-only/](https://hallard.me/raspberry-pi-read-only/)
+[http://petr.io/en/blog/2015/11/09/read-only-raspberry-pi-with-jessie/](http://petr.io/en/blog/2015/11/09/read-only-raspberry-pi-with-jessie/)
 
 Setup apps
 
@@ -209,8 +202,4 @@ Finally, switch to Read-Only filesystem
     fw_setenv bootargs root=ubi0:rootfs rootfstype=ubifs ro fastboot noswap earlyprintk ubi.mtd=4
 
 Reboot and enjoy\!
-
-
-
-
 

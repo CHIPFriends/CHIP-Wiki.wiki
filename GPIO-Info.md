@@ -2,96 +2,12 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20210222094348/http://www.chip-community.org/index.php/GPIO\_Info)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # GPIO Info
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 GPIO lines are single-bit input/output connections that can interface
 the CHIP board to external devices.
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1
-    Introduction](#Introduction)
-  - [2 Command Line
-    and Shell Script
-    Access](#Command_Line_and_Shell_Script_Access)
-      - [2.1
-        Low-level
-        access](#Low-level_access)
-      - [2.2
-        Symbolic access](#Symbolic_access)
-  - [3 C
-    Access](#C_Access)
-  - [4 Python
-    Access](#Python_Access)
-  - [5 GPIO Line
-    Numbers](#GPIO_Line_Numbers)
-  - [6 Memory
-    Mapped Access](#Memory_Mapped_Access)
-  - [7
-    Speed](#Speed)
-  - [8
-    Interrupts](#Interrupts)
-  - [9 Electrical
-    Characteristics](#Electrical_Characteristics)
-      - [9.1
-        CSI](#CSI)
-      - [9.2
-        XIO](#XIO)
-          - [9.2.1
-            Details](#Details)
-
-
-
-  
 
 ## Introduction
 
@@ -104,7 +20,7 @@ There are multiple classes of GPIO lines:
   - CSI - GPIO lines handled directly by CHIP's CPU. Access to CSI lines
     is relatively fast.
   - XIO - Expanded GPIO lines handled by a [PCF8574A
-    device](https://web.archive.org/web/20210222094348/http://www.ti.com/lit/ds/symlink/pcf8574a.pdf),
+    device](http://www.ti.com/lit/ds/symlink/pcf8574a.pdf),
     connected to the CPU via I2C bus. Access to XIO is relatively slow.
   - ...
 
@@ -150,8 +66,6 @@ other program to export and use. The convention is that a program should
 first export, and if the export operation fails, it should assume that
 line is already being used by some other program.
 
-  
-
 ### Symbolic access
 
 There is now a simple shell package you can download which provides a
@@ -161,18 +75,14 @@ derives the correct numbers at run-time, making your shell scripts
 portable across different versions of CHIP OS. See [this
 post](https://web.archive.org/web/20210222094348/https://bbs.nextthing.co/t/symbolic-access-to-gpio-from-shell/5786?u=fordsfords).
 
-  
-
 ## C Access
 
-You can find a C library for accessing the GPIO in the [Software
-Libraries](/web/20210222094348/http://www.chip-community.org/index.php/Software_Libraries "Software Libraries")
+You can find a C library for accessing the GPIO in the [[Software Libraries]]
 page.
 
 ## Python Access
 
-For GPIO access by Python programs, see the packages in the [Software
-Libraries](/web/20210222094348/http://www.chip-community.org/index.php/Software_Libraries "Software Libraries")
+For GPIO access by Python programs, see the packages in the [[Software Libraries]]
 page. Note that the Python library encourages the use of symbolic GPIO
 line names rather than numeric.
 
@@ -185,7 +95,7 @@ A more complex one: (Adafruit Library hack)
 ## GPIO Line Numbers
 
 GPIO lines are generally accessed by software via the
-[Sysfs](https://web.archive.org/web/20210222094348/https://en.wikipedia.org/wiki/Sysfs)
+[Sysfs](https://en.wikipedia.org/wiki/Sysfs)
 driver: "/sys/class/gpio". This driver associates a number with each
 GPIO line according to the following excellent table
 [posted](https://web.archive.org/web/20210222094348/https://bbs.nextthing.co/t/solved-gpio-line-numbers/2931?u=fordsfords)
@@ -218,8 +128,7 @@ numbers.
 | LCD-D12  |   108   |  | CSICK     |   129   |  |          |         |  |        |                         |
 
 The numbers in this table are just a conversion from the gpio's P-code.
-This code can be found in the line overview section of the [hardware
-Information](/web/20210222094348/http://www.chip-community.org/index.php/Hardware_Information "Hardware Information")
+This code can be found in the line overview section of the [[Hardware Information]]
 page. You'll find for example that the LCD\_CLK line is connected to a
 line on the processor which also serves gpio PD24. This is always of the
 form P\[letter\]\[number\]. Insert these in the following formula:
@@ -236,8 +145,6 @@ So line PD24 becomes
 
 Note: this doesn't count for the XIO lines in the last column, as these
 are not directly connected to the R8 processor.
-
-  
 
 ## Memory Mapped Access
 
@@ -259,8 +166,6 @@ Also, notice that the kernel driver is designed to allow different
 applications (processes) to access different GPIO lines independently
 from each other. This user-mode driver basically only lets a single
 application access a set of 8 lines.
-
-  
 
 ## Speed
 
@@ -397,8 +302,4 @@ with value "1". While unusual, this design has some advantages.
     is needed is to drive active-high circuits that require more than
     \~50 uA of current. In that case, it is recommended that the XIO
     line drive a FET transistor.
-
-
-
-
 

@@ -2,72 +2,9 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-
 (source: https://web.archive.org/web/20200223215305/http://www.chip-community.org:80/index.php/Compatible\_games\_and\_emulators\_list)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Compatible games and emulators list
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-## Contents
-
-
-
-  - [1 Legend (like
-    on map)](#Legend_.28like_on_map.29)
-      - [1.1
-        Categories:](#Categories:)
-          - [1.1.1
-            Screen
-            compatibility:](#Screen_compatibility:)
-  - [2 Q\&A (a.k.a.
-    F.A.Q.)](#Q.26A_.28a.k.a._F.A.Q..29)
-  - [3 Game
-    list](#Game_list)
-
-
 
 ## Legend (like on map)
 
@@ -75,25 +12,17 @@
 
   - Compatible
 
-
-
     Works with no issues
 
   - Works
-
-
 
     works good, could be better
 
   - incompatible
 
-
-
     Doesn't work yet for one reason or another.
 
   - Needs GPU Drivers
-
-
 
     most of 3D games and some of 2D need hardware acceleration for fast work, but now we are still waiting for driver. They may work, but not at playable FPS (like Warzone2100)
 
@@ -101,11 +30,7 @@
 
   - Works with PocketCHIP Screen (composite and DIP too)
 
-
-
   - through composite (DIP too)
-
-
 
   - only through DIP
 
@@ -129,11 +54,11 @@ An example of this would be.
 
 # Game list
 
-[*Sil*](https://web.archive.org/web/20200223215305/http://www.amirrorclear.net/flowers/game/sil/)
+[*Sil*](http://www.amirrorclear.net/flowers/game/sil/)
 Compatible
 
 Download source
-[*Here*](https://web.archive.org/web/20200223215305/http://www.amirrorclear.net/flowers/game/sil/Sil-130-src.zip)
+[*Here*](http://www.amirrorclear.net/flowers/game/sil/Sil-130-src.zip)
 
 Extract
 
@@ -148,19 +73,19 @@ curses only "Compile for Linux" variation block.
 
 run with ./sil from Sil main folder.
 
-[*Omega*](https://web.archive.org/web/20200223215305/https://sourceforge.net/projects/omega-roguelike/)
+[*Omega*](https://sourceforge.net/projects/omega-roguelike/)
 Compatible
 
 Download last stable source
-[*Here*](https://web.archive.org/web/20200223215305/http://www.alcyone.com/binaries/omega/omega-0.80.2-src.tar.gz)
+[*Here*](http://www.alcyone.com/binaries/omega/omega-0.80.2-src.tar.gz)
 
 Extract and run make
 
-[*Brogue*](https://web.archive.org/web/20200223215305/https://sites.google.com/site/broguegame/)
+[*Brogue*](https://sites.google.com/site/broguegame/)
 Compatible
 
 Download a Linux version (with source)
-[*Here*](https://web.archive.org/web/20200223215305/https://sites.google.com/site/broguegame/brogue-1.7.4-linux-i386.tbz2)
+[*Here*](https://sites.google.com/site/broguegame/brogue-1.7.4-linux-i386.tbz2)
 
 Extract it
 
@@ -184,37 +109,37 @@ then
 
     make curses
 
-[*Moria*](https://web.archive.org/web/20200223215305/http://www.remarque.org/~grabiner/moria.html)
+[*Moria*](http://www.remarque.org/~grabiner/moria.html)
 Compatible
 
 ``` 
  sudo apt install moria 
 ```
 
-[*Angband*](https://web.archive.org/web/20200223215305/http://rephial.org/)
+[*Angband*](http://rephial.org/)
 Compatible
 
 See
 [*This*](https://web.archive.org/web/20200223215305/https://bbs.nextthing.co/t/angband-4-0-5-arm-binaries-ncurses-only-for-chip/)
 Post for Build
 
-[*Gearhead 1*](https://web.archive.org/web/20200223215305/http://www.gearheadrpg.com/)
+[*Gearhead 1*](http://www.gearheadrpg.com/)
 Compatible
 
 Download Freepascal
-[*Here*](https://web.archive.org/web/20200223215305/http://www.freepascal.org/download.var)
+[*Here*](http://www.freepascal.org/download.var)
 
 Extract and install with sudo sh install.sh
 
 Download Gearhead source
-[*Here*](https://web.archive.org/web/20200223215305/https://github.com/jwvhewitt/gearhead-1/archive/v1.302.tar.gz)
+[*Here*](https://github.com/jwvhewitt/gearhead-1/archive/v1.302.tar.gz)
 
 Extract and compile with
 
     fpc gharena
 
 [*Dwarf
-Fortress*](https://web.archive.org/web/20200223215305/http://www.bay12games.com/dwarves/)
+Fortress*](http://www.bay12games.com/dwarves/)
 Not Native
 
 (Thank you @kainxkitsune for explaining this to me\!)
@@ -232,11 +157,11 @@ SSH into your host, find DF's directory and run ./df
 
 FUN\!\!
 
-[*Nlarn*](https://web.archive.org/web/20200223215305/http://nlarn.sourceforge.net/)
+[*Nlarn*](http://nlarn.sourceforge.net/)
 Compatible
 
 Download Source
-[*Here*](https://web.archive.org/web/20200223215305/https://sourceforge.net/projects/nlarn/files/nlarn/0.7.2/nlarn-0.7.2.tar.gz)
+[*Here*](https://sourceforge.net/projects/nlarn/files/nlarn/0.7.2/nlarn-0.7.2.tar.gz)
 Extract it Get everything you need to compile it
 
 ``` 
@@ -252,63 +177,63 @@ LDFLAGS += -lz -lm
 Then just run make
 
 [*Frozen
-Depths*](https://web.archive.org/web/20200223215305/http://frozendepths.net/)
+Depths*](http://frozendepths.net/)
 Compatible
 
 Native ARM build
-[*Here*](https://web.archive.org/web/20200223215305/http://frozendepths.net/FD105ARM.tar.gz)
+[*Here*](http://frozendepths.net/FD105ARM.tar.gz)
 
-[*Zangband*](https://web.archive.org/web/20200223215305/http://www.zangband.org/)
+[*Zangband*](http://www.zangband.org/)
 Compatible
 
 ``` 
  sudo apt install zangband 
 ```
 
-[*Nethack*](https://web.archive.org/web/20200223215305/http://www.nethack.org/)
+[*Nethack*](http://www.nethack.org/)
 Compatible
 
 ``` 
  sudo apt install nethack-console 
 ```
 
-[*Frotz*](https://web.archive.org/web/20200223215305/http://frotz.sourceforge.net/)
+[*Frotz*](http://frotz.sourceforge.net/)
 Compatible
 
 ``` 
  sudo apt install frotz 
 ```
 
-[*Cataclysm-DDa'*](https://web.archive.org/web/20200223215305/http://en.cataclysmdda.com/)
+[*Cataclysm-DDa'*](http://en.cataclysmdda.com/)
 Compatible
 
 Refer to
 [*This*](https://web.archive.org/web/20200223215305/https://bbs.nextthing.co/t/cataclysm-dda-0-c-arm-binaries-for-chip-raspberrypi/7305?u=kainxkitsune)
 Link for CHIP Cataclysm-DDA Build
 
-[*FreeCiv*](https://web.archive.org/web/20200223215305/http://freeciv.org/)
+[*FreeCiv*](http://freeciv.org/)
 Compatible
 
     sudo apt install freeciv-client-gtk
 
-[*Warzone2100*](https://web.archive.org/web/20200223215305/https://wz2100.net/)
+[*Warzone2100*](https://wz2100.net/)
 Needs GPU Drivers
 
     sudo apt install warzone2100 (works with ~0.5 FPS now)
 
-[*DOSBOX*](https://web.archive.org/web/20200223215305/http://www.dosbox.com/)
+[*DOSBOX*](http://www.dosbox.com/)
 Compatible
 
 (DOS emulator, good for old PC games)
 
     sudo apt-get dosbox
 
-[*Pico-8*](https://web.archive.org/web/20200223215305/http://www.lexaloffle.com/pico-8.php)Compatible
+[*Pico-8*](http://www.lexaloffle.com/pico-8.php)Compatible
 - available on C.H.I.P. and pre-installed on Pocket C.H.I.P. :
 
     sudo apt update && sudo apt install chip-pico-8
 
-[*OpenTTD*](https://web.archive.org/web/20200223215305/https://www.openttd.org/)
+[*OpenTTD*](https://www.openttd.org/)
 Compatible
 
     sudo apt install openttd
@@ -325,8 +250,4 @@ Compatible
 *Crawl* Compatible
 
     sudo apt install crawl
-
-
-
-
 
