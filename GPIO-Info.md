@@ -109,8 +109,9 @@ programs or shell scripts that access GPIO, it is suggested that you use
 a package that allows symbolic name access rather than using the line
 numbers.
 
+
 | NAME     | GPIONUM |  | NAME      | GPIONUM |  | NAME     | GPIONUM |  | NAME   |  GPIONUM (on expander)  |
-| -------- | :-----: |  | --------- | :-----: |  | -------- | :-----: |  | ------ | :---------------------: |
+|----------|:-------:|--|-----------|:-------:|--|----------|:-------:|--|--------|:-----------------------:|
 | PWM0     |   34    |  | LCD-D13   |   109   |  | CSIHSYNC |   130   |  | XIO-P0 | 408 (4.3) or 1016 (4.4) |
 | AP-EINT3 |   35    |  | LCD-D14   |   110   |  | CSIVSYNC |   131   |  | XIO-P1 | 409 (4.3) or 1017 (4.4) |
 | TWI1-SCK |   47    |  | LCD-D15   |   111   |  | CSID0    |   132   |  | XIO-P2 | 410 (4.3) or 1018 (4.4) |
