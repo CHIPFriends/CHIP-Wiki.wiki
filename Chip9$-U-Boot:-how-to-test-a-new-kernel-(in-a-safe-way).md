@@ -2,7 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-(source: https://web.archive.org/web/20200223185024/http://www.chip-community.org:80/index.php/Chip9$\_U-Boot:\_how\_to\_test\_a\_new\_kernel\_(in\_a\_safe\_way))
+(source: https://web.archive.org/web/20200223185024/http://www.chip-community.org:80/index.php/Chip9$_U-Boot:_how_to_test_a_new_kernel_(in_a_safe_way))
 
 # Chip9$ U-Boot: how to test a new kernel (in a safe way)
 
@@ -45,7 +45,7 @@ The USB/Serial converter must be connected to U14 in this way:
 In this picture I have used a 3 pin male/male 90 degree strip to join
 the pins from the converter and the U14 socket.
 
-[![Chipusbuart1.jpg](/web/20200223185024im_/http://www.chip-community.org/images/0/0b/Chipusbuart1.jpg)](/web/20200223185024/http://www.chip-community.org/index.php/File:Chipusbuart1.jpg)
+![Chipusbuart1.jpg](https://web.archive.org/web/20180422004347im_/http://www.chip-community.org/images/0/0b/Chipusbuart1.jpg)
 
 Connect the converter to a USB port of a GNU-Linux box (I am using my
 Debian/SID Laptop).
