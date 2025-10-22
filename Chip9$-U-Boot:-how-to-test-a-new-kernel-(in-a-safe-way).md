@@ -45,7 +45,7 @@ The USB/Serial converter must be connected to U14 in this way:
 In this picture I have used a 3 pin male/male 90 degree strip to join
 the pins from the converter and the U14 socket.
 
-![Chipusbuart1.jpg](https://web.archive.org/web/20180422004347im_/http://www.chip-community.org/images/0/0b/Chipusbuart1.jpg)
+[[https://github.com/CHIPFriends/CHIP-Wiki/blob/main/imgs/Chipusbuart1.jpg]]
 
 Connect the converter to a USB port of a GNU-Linux box (I am using my
 Debian/SID Laptop).
