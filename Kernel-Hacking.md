@@ -1,4 +1,4 @@
-(source: https://web.archive.org/web/20200223184421/http://www.chip-community.org:80/index.php/Kernel\_Hacking)
+(source: https://web.archive.org/web/20200223184421/http://www.chip-community.org:80/index.php/Kernel_Hacking)
 
 NTC put together a good OS for CHIP. But there's always room for
 improvement!
