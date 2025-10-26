@@ -8,7 +8,7 @@
 | There is no longer official support but the community, at the time, did all it could to preserve all CHIP related online assets and archived them. See the [[Archives]] page for more information | 
 
 
-![Chipcomlogo.png](https://github.com/CHIPFriends/CHIP-Wiki/blob/main/Chipcomlogo.png)
+![Chipcomlogo.png](https://github.com/CHIPFriends/CHIP-Wiki/blob/main/imgs/Chipcomlogo.png)
 
 
 **C.H.I.P. Single-Board Computer Wiki**. Hosted on GitHub.
