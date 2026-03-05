@@ -1,9 +1,14 @@
-# Project-chip-crumbs GitHub C.H.I.P. repositories forks
+# Organizations with mirrored NTC git repositories
+
+- [JFPossibilities (96 repos)](http://chip.jfpossibilities.com/gits/)
+- [ntc-chip-revived (97 repos)](https://github.com/ntc-chip-revived)
+- [Project-chip-crumbs (128 repos)](https://github.com/Project-chip-crumbs)
+
+
+# Source Repos of the Project-chip-crumbs GitHub C.H.I.P. forks
 
 This is a list of C.H.I.P. related GitHub repositories
-
 It was based on the Project-chip-crumbs org forks
-
 The links of repositories listed point to the original ones from where the Project-chip-crumbs org forks were made.
 
 (NOTE: pcc=Project-chip-crumbs)
@@ -96,3 +101,7 @@ The links of repositories listed point to the original ones from where the Proje
 | [PocketCHIP-PCB](http://github.com/mcilhargey/PocketCHIP-PCB) | [pcc](http://github.com/Project-chip-crumbs/PocketCHIP-PCB) | PocketC.H.I.P. PCBA Release Files | [mcilhargey](http://github.com/mcilhargey) |
 | [PockulusCHIP](http://github.com/manusw/PockulusCHIP) | [pcc](http://github.com/Project-chip-crumbs/PockulusCHIP) | PockulusC.H.I.P. VR Bezel | [manusw](http://github.com/manusw) |
 | [pocketChip-keyboardPatch](http://github.com/puskyer/pocketChip-keyboardPatch) | [pcc](http://github.com/Project-chip-crumbs/pocketChip-keyboardPatch) | A script to update the PocketCHIP keyboard mapping | [puskyer](http://github.com/puskyer) |
+
+
+
+
