@@ -1,9 +1,9 @@
-| :warning: Mind the Gap Between Truth and The Broken Links and Obsolete or Outdated Information Ahead. Mind the Gap. |
+| :warning: Broken Links and Obsolete or Outdated Information Ahead. :warning: Mind the Gap. |
 |:----------------------------------------------|
-|This Wiki page is under construction. Feel free to contribute, fix broken links, restore images, and help bring this archive back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. | 
+|This Wiki is a revival attempt of the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page). Feel free to contribute, fix broken links, restore images, and help bring this archive back to life. Let's take the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. | 
 
 
-| :exclamation: Next Thing Co. has ceased operations many years ago. |
+| :exclamation: Next Thing Co. has ceased operations many years ago. :exclamation: |
 |:----------------------------------------------|
 | There is no longer official support but the community, at the time, did all it could to preserve all CHIP related online assets and archived them. See the [[Archives]] page for more information | 
 
