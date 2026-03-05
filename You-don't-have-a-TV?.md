@@ -2,7 +2,7 @@
 |:----------------------------------------------|
 |This Wiki page is under construction. Feel free to contribute ([[Guidelines]]), fix broken links, restore images, update no longer valid statements, etc and help bring the CHIP wiki back to life. Let's revive the [archived CHIP wiki](https://web.archive.org/web/20201112031913/http://www.chip-community.org/index.php/Main_Page) and make it editable again. When all broken links and all other issues with this page are fixed, this header should be removed.|
 
-(source: https://web.archive.org/web/20180603233159/http://www.chip-community.org/index.php/You\_don%27t\_have\_a\_TV%3F)
+(source: https://web.archive.org/web/20180603233159/http://www.chip-community.org/index.php/You_don%27t_have_a_TV%3F)
 
 # You don't have a TV?
 
