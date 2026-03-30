@@ -1,8 +1,12 @@
-# USB Boot script for macromorgans 5.14.0-0.bpo.2-armmp image (boot.txt => /boot/boot.scr)
+USB Boot script for macromorgans 5.14.0-0.bpo.2-armmp image (boot.txt => /boot/boot.scr)
+
+Convert the below boot.txt file contents writing the output to /boot/boot.scr using the following command
 
 ```
 sudo mkimage -T script -n 'PocketCHIP USB Boot script for macromorgans 5.14.0-0.bpo.2-armmp image' -d boot.txt boot.scr
 ```
+
+# boot.scr (boot.txt)
 
 ```
 # flash-kernel: bootscr.chip
